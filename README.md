@@ -42,3 +42,10 @@ fr/graffigny/
 
 ## Publier plus tard
 Une fois la V2 validée, fusionner `dev-chatgpt` dans `main`. Aucun déploiement en production n'est effectué par cette branche.
+
+## Français — portail et Rimbaud V1 (12 décembre 2026)
+- Portail : `fr/index.html`, navigation par séquence, méthodologie et grammaire. Les URL existantes sont conservées.
+- Rimbaud : `fr/rimbaud/` (161 items, 22 poèmes, 3 niveaux, 4 formats). Le moteur commun utilise `window.REVISION_APP_ID` défini avant son chargement ; par défaut, il conserve la clé historique Graffigny. Rimbaud n’envoie pas de télémétrie.
+- Contraction : `fr/methodologie/contraction/`, import de `navarc34/test-app` (main, blob 2c4a543cb220fbe74e73fe92feb2a69fd17a15a2). Double montage React et beacon Cloudflare supprimés, lien retour ajouté. Tailwind CDN et suivi Apps Script conservés.
+- Recette locale : `python -m http.server 8000`, puis http://localhost:8000/fr/. Tester les liens, les 12 modules, la session quotidienne, la persistance et la réinitialisation indépendante des deux œuvres, puis les modules de contraction sur ordinateur et mobile.
+- Avant fusion : vérifier la divergence de main et dev-chatgpt, préserver les modifications de production. Aucun changement de main dans ce chantier.
