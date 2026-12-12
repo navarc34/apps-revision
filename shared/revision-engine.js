@@ -3,13 +3,14 @@
 "use strict";
 const VERSION="2.0.0";
 const DAY=86400000;
-const KEY="apps-revision:graffigny:v2";
+const APP=global.REVISION_APP_ID||"graffigny";
+const KEY="apps-revision:"+APP+":v2";
 function safeRead(key){try{return JSON.parse(localStorage.getItem(key)||"null")}catch(e){return null}}
 function safeWrite(key,value){try{localStorage.setItem(key,JSON.stringify(value))}catch(e){}}
-function initial(){const old=safeRead("graffigny-progress")||{};return {version:2,items:{},history:[],legacyScores:old}}
+function initial(){const old=APP==="graffigny"?(safeRead("graffigny-progress")||{}):{};return {version:2,items:{},history:[],legacyScores:old}}
 function load(){const saved=safeRead(KEY);return saved&&saved.version===2&&saved.items? saved:initial()}
 function save(data){safeWrite(KEY,data)}
-function itemKey(level,type,item){return item.id||("graffigny-"+level+"-"+type+"-"+String(item.index||0))}
+function itemKey(level,type,item){return item.id||(APP+"-"+level+"-"+type+"-"+String(item.index||0))}
 function record(prev,key,correct,now=Date.now()){
  const items={...prev.items},old=items[key]||{attempts:0,correct:0,streak:0,intervalDays:0};
  const streak=correct?(old.streak||0)+1:0;
