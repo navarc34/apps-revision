@@ -1131,84 +1131,95 @@ window.RIMBAUD_DATA = {
           "themeIds": []
         },
         {
-          "source": "Reconnaître un poème",
-          "texte": "« On n’est pas sérieux, quand on a dix-sept ans. »",
-          "consigne": "Retrouve le titre.",
-          "reponse": [
-            "« Roman »."
-          ],
-          "tip": "Pense à l’adolescence et aux émois amoureux.",
           "tag": "Les 22 poèmes",
           "tags": [
             "Les 22 poèmes"
           ],
           "id": "rimbaud-c1",
-          "type": "cit",
+          "type": "quiz",
           "poemNumber": 12,
           "themeIds": [
             "amour"
-          ]
+          ],
+          "q": "« On n’est pas sérieux, quand on a dix-sept ans. »\n\nDe quel poème des *Cahiers de Douai* cet extrait est-il tiré ?",
+          "hint": "Pense à l’adolescence et aux émois amoureux.",
+          "choices": [
+            "« Roman »",
+            "« Première soirée »",
+            "« La Maline »",
+            "« Rêvé pour l’hiver »"
+          ],
+          "correct": 0,
+          "why": "« Roman »."
         },
         {
-          "source": "Reconnaître un poème",
-          "texte": "« La blanche Ophélia flotte comme un grand lys »",
-          "consigne": "Retrouve le titre et la référence littéraire.",
-          "reponse": [
-            "« Ophélie ».",
-            "*Hamlet*, de Shakespeare."
-          ],
-          "tip": "Le prénom constitue un indice.",
           "tag": "Les 22 poèmes",
           "tags": [
             "Les 22 poèmes"
           ],
           "id": "rimbaud-c2",
-          "type": "cit",
+          "type": "quiz",
           "poemNumber": 5,
           "themeIds": [
             "mythologie",
             "mort"
-          ]
+          ],
+          "q": "« La blanche Ophélia flotte comme un grand lys »\n\nDe quel poème des *Cahiers de Douai* cet extrait est-il tiré ?",
+          "hint": "Le prénom constitue un indice.",
+          "choices": [
+            "« Le Dormeur du val »",
+            "« Ophélie »",
+            "« Sensation »",
+            "« Soleil et chair »"
+          ],
+          "correct": 1,
+          "why": "« Ophélie ». *Hamlet*, de Shakespeare."
         },
         {
-          "source": "Reconnaître un poème",
-          "texte": "« Mon auberge était à la Grande-Ourse. »",
-          "consigne": "Quel poème évoque ainsi le vagabondage ?",
-          "reponse": [
-            "« Ma Bohème » (Fantaisie)."
-          ],
-          "tip": "Le ciel étoilé tient lieu d’abri.",
           "tag": "Les 22 poèmes",
           "tags": [
             "Les 22 poèmes"
           ],
           "id": "rimbaud-c3",
-          "type": "cit",
+          "type": "quiz",
           "poemNumber": 22,
           "themeIds": [
             "nature",
             "creation"
-          ]
+          ],
+          "q": "« Mon auberge était à la Grande-Ourse. »\n\nDe quel poème des *Cahiers de Douai* cet extrait est-il tiré ?",
+          "hint": "Le ciel étoilé tient lieu d’abri.",
+          "choices": [
+            "« Au Cabaret-Vert »",
+            "« Rêvé pour l’hiver »",
+            "« Ma Bohème »",
+            "« Sensation »"
+          ],
+          "correct": 2,
+          "why": "« Ma Bohème » (Fantaisie)."
         },
         {
-          "source": "Reconnaître un poème",
-          "texte": "« Mais l’amour infini me montera dans l’âme »",
-          "consigne": "Retrouve le titre.",
-          "reponse": [
-            "« Sensation »."
-          ],
-          "tip": "La nature est source de bonheur.",
           "tag": "Les 22 poèmes",
           "tags": [
             "Les 22 poèmes"
           ],
           "id": "rimbaud-c4",
-          "type": "cit",
+          "type": "quiz",
           "poemNumber": 2,
           "themeIds": [
             "nature",
             "quotidien"
-          ]
+          ],
+          "q": "« Mais l’amour infini me montera dans l’âme »\n\nDe quel poème des *Cahiers de Douai* cet extrait est-il tiré ?",
+          "hint": "La nature est source de bonheur.",
+          "choices": [
+            "« Soleil et chair »",
+            "« Ma Bohème »",
+            "« Roman »",
+            "« Sensation »"
+          ],
+          "correct": 3,
+          "why": "« Sensation »."
         }
       ],
       "themes": [
