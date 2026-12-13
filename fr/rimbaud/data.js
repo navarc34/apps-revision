@@ -1347,7 +1347,7 @@ window.RIMBAUD_DATA = {
           "more": "La France impériale affronte la Prusse et ses alliés allemands. La défaite de Sedan entraîne la chute de Napoléon III."
         },
         {
-          "q": "Que se passe-t-il le 4 septembre 1870 ?",
+          "q": "Quel événement politique se produit le 4 septembre 1870 ?",
           "a": "La IIIe République est proclamée, après la chute du Second Empire.",
           "tag": "Contexte",
           "tags": [
@@ -1374,7 +1374,7 @@ window.RIMBAUD_DATA = {
           }
         },
         {
-          "q": "Que privilégient les poètes parnassiens ?",
+          "q": "Quelles dimensions de la poésie les poètes parnassiens privilégient-ils ?",
           "a": "Le travail du vers et la beauté formelle ; Rimbaud adresse des poèmes à Banville en 1870.",
           "tag": "Contexte",
           "tags": [
@@ -1457,7 +1457,7 @@ window.RIMBAUD_DATA = {
           "type": "quiz"
         },
         {
-          "s": "La Commune de Paris précède la rédaction des *Cahiers de Douai*.",
+          "s": "Le gouvernement révolutionnaire de la Commune de Paris précède la rédaction des *Cahiers de Douai*.",
           "v": false,
           "why": "Faux. Les poèmes des *Cahiers de Douai* datent de 1870 ; la Commune de Paris a lieu du 18 mars au 28 mai 1871.",
           "tag": "Contexte",
@@ -1496,7 +1496,7 @@ window.RIMBAUD_DATA = {
           "tags": [
             "Contexte historique et littéraire"
           ],
-          "q": "Que se passe-t-il à Sedan en septembre 1870 ?",
+          "q": "Quel événement historique se produit à Sedan en septembre 1870 ?",
           "a": "L’armée française est vaincue ; Napoléon III est fait prisonnier. Le Second Empire s’effondre.",
           "more": "Sedan est une ville des Ardennes. La capitulation du 2 septembre 1870 précipite la proclamation de la République à Paris.",
           "image": {
@@ -1550,7 +1550,7 @@ window.RIMBAUD_DATA = {
           "tags": [
             "Contexte historique et littéraire"
           ],
-          "q": "À quel auteur fait référence le poème « Le Châtiment de Tartufe » ?",
+          "q": "À quel auteur de théâtre fait référence le poème « Le Châtiment de Tartufe » ?",
           "a": "Molière, auteur de *Tartuffe*, comédie dénonçant l’hypocrisie du faux dévot.",
           "more": "Un dévot est une personne très attachée à la religion et à ses pratiques. Un faux dévot affiche une piété qui n’est pas sincère. Molière (1622-1673), dramaturge français, dénonce cette hypocrisie dans sa comédie *Tartuffe*.",
           "image": {
