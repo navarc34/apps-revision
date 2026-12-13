@@ -8,7 +8,7 @@ la couverture typographique de secours s’affiche (aucun lien cassé visible).
 | `lettres-peruvienne.jpg` | Portrait de Mme de Graffigny, ou frontispice d’une édition ancienne |
 | `ourika.jpg` | Portrait de Claire de Duras, ou illustration d’époque |
 | `americanah.jpg` | Photographie libre de droits de C. N. Adichie, ou visuel de votre choix |
-| `rimbaud.jpg` | Portrait de Rimbaud par Carjat (1871) |
+| `rimbaud.jpg` | *(facultatif)* Rimbaud est déjà chargé depuis Wikimedia Commons (portrait de Carjat, domaine public, comme dans l’app). Un fichier local est préférable à terme : plus rapide, et aucune requête vers un site tiers. |
 
 ## Format
 - Portrait **2:3**, idéalement **600 × 900 px** (400 × 600 px au minimum), recadré à la main.

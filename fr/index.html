@@ -9,7 +9,8 @@
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230D766F'/%3E%3Ctext x='32' y='47' font-size='44' text-anchor='middle' fill='white' font-family='Georgia,serif' font-style='italic'%3EF%3C/text%3E%3C/svg%3E">
 <link rel="preload" href="assets/fonts/eb-garamond-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="assets/fonts/hanken-grotesk-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="assets/portail.css?v=1.0.0">
+<link rel="stylesheet" href="assets/theme.css?v=1.1.0">
+<link rel="stylesheet" href="assets/portail.css?v=1.1.0">
 </head>
 <body>
 <a class="skip" href="#contenu">Aller au contenu</a>
@@ -18,8 +19,8 @@
   <div class="top-in">
     <span class="brand">Révisions de français</span>
     <nav aria-label="Rubriques">
-      <a href="#idees">Littérature d’idées</a>
-      <a href="#poesie">Poésie</a>
+      <a href="#poesie">Rimbaud</a>
+      <a href="#idees">Graffigny</a>
       <a href="#methodologie">Méthodologie</a>
       <a href="#grammaire">Grammaire</a>
     </nav>
@@ -30,6 +31,39 @@
   <section class="hero" aria-labelledby="titre">
     <h1 id="titre">Français</h1>
     <p>Révise les œuvres de tes séquences, entraîne-toi aux exercices du bac et reprends les points de grammaire.</p>
+  </section>
+
+  <!-- Séquence 2 -->
+  <section class="chapter" id="poesie" aria-labelledby="poesie-titre">
+    <div class="head">
+      <p class="seq">Séquence 2</p>
+      <h2 id="poesie-titre">Poésie</h2>
+      <p class="parcours"><small>Parcours</small><q>Émancipations créatrices</q></p>
+    </div>
+    <ul class="shelf">
+      <li>
+        <a class="work" href="./rimbaud/" style="--c-bg:#5A2A3B;--c-fg:#F5DDE5">
+          <div class="cover">
+            <div class="art" aria-hidden="true"><span class="art-by">Arthur Rimbaud</span><span class="art-title">Cahiers de Douai</span></div>
+            <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Rimbaud-Carjat-02.jpg?width=640" alt="" width="400" height="600" decoding="async" referrerpolicy="no-referrer" style="object-position:50% 18%" onerror="this.remove()">
+          </div>
+          <div class="txt">
+            <span class="kind">Œuvre intégrale</span>
+            <h3 class="name"><em>Cahiers de Douai</em></h3>
+            <span class="by">Arthur Rimbaud</span>
+            <span class="about">Biographie, connaissance des 22 poèmes, contexte et émancipations.</span>
+          </div>
+        </a>
+      </li>
+      <li class="later">
+        <p class="later-title">Lectures cursives à venir</p>
+        <ul>
+          <li><em>Le Spleen de Paris</em><span>Charles Baudelaire</span></li>
+          <li><em>Alcools</em><span>Guillaume Apollinaire</span></li>
+          <li><em>Le Parti pris des choses</em><span>Francis Ponge</span></li>
+        </ul>
+      </li>
+    </ul>
   </section>
 
   <!-- Séquence 1 -->
@@ -79,39 +113,6 @@
             <span class="by">Chimamanda Ngozi Adichie</span>
           </div>
         </a>
-      </li>
-    </ul>
-  </section>
-
-  <!-- Séquence 2 -->
-  <section class="chapter" id="poesie" aria-labelledby="poesie-titre">
-    <div class="head">
-      <p class="seq">Séquence 2</p>
-      <h2 id="poesie-titre">Poésie</h2>
-      <p class="parcours"><small>Parcours</small><q>Émancipations créatrices</q></p>
-    </div>
-    <ul class="shelf">
-      <li>
-        <a class="work" href="./rimbaud/" style="--c-bg:#5A2A3B;--c-fg:#F5DDE5">
-          <div class="cover">
-            <div class="art" aria-hidden="true"><span class="art-by">Arthur Rimbaud</span><span class="art-title">Cahiers de Douai</span></div>
-            <img src="assets/covers/rimbaud.jpg" alt="" width="400" height="600" loading="lazy" decoding="async" onerror="this.remove()">
-          </div>
-          <div class="txt">
-            <span class="kind">Œuvre intégrale</span>
-            <h3 class="name"><em>Cahiers de Douai</em></h3>
-            <span class="by">Arthur Rimbaud</span>
-            <span class="about">Biographie, 22 poèmes, thèmes et analyse poétique.</span>
-          </div>
-        </a>
-      </li>
-      <li class="later">
-        <p class="later-title">Lectures cursives à venir</p>
-        <ul>
-          <li><em>Le Spleen de Paris</em><span>Charles Baudelaire</span></li>
-          <li><em>Alcools</em><span>Guillaume Apollinaire</span></li>
-          <li><em>Le Parti pris des choses</em><span>Francis Ponge</span></li>
-        </ul>
       </li>
     </ul>
   </section>

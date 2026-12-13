@@ -1,37 +1,14 @@
-/* Portail /fr — feuille de style autonome.
-   Ne dépend pas de shared/catalog.css (encore utilisé par les pages latin). */
-
-@font-face{font-family:"EB Garamond";font-style:normal;font-weight:400 800;font-display:swap;
-  src:url("fonts/eb-garamond-latin-wght-normal.woff2") format("woff2")}
-@font-face{font-family:"EB Garamond";font-style:italic;font-weight:400 800;font-display:swap;
-  src:url("fonts/eb-garamond-latin-wght-italic.woff2") format("woff2")}
-@font-face{font-family:"Hanken Grotesk";font-style:normal;font-weight:100 900;font-display:swap;
-  src:url("fonts/hanken-grotesk-latin-wght-normal.woff2") format("woff2")}
+/* Portail /fr — styles propres à la page d’accueil.
+   Les polices, couleurs et bases communes sont dans theme.css (à charger avant). */
 
 :root{
-  --bg:#F2F4F6;
-  --ink:#141A26;
-  --ink-2:#4B5565;
-  --line:#D8DDE5;
-  --accent:#0D766F;
-
-  --serif:"EB Garamond",Garamond,"Iowan Old Style","Palatino Linotype",Georgia,serif;
-  --sans:"Hanken Grotesk",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
-
   --max:1180px;
   --gutter:clamp(20px,5vw,64px);
   --head-h:56px;
   --cover-w:208px;
   --gap-x:28px;
-  color-scheme:light;
 }
 
-*,*::before,*::after{box-sizing:border-box}
-html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
-@media (prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
-body{margin:0;background:var(--bg);color:var(--ink);font:400 16px/1.55 var(--sans);
-  -webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
-a{color:inherit}
 ul{list-style:none;margin:0;padding:0}
 h1,h2,h3,p{margin:0}
 
@@ -56,7 +33,7 @@ h1,h2,h3,p{margin:0}
 
 /* ───── Titre ───── */
 .hero{max-width:var(--max);margin:0 auto;
-  padding:clamp(44px,8vw,112px) var(--gutter) clamp(36px,5vw,72px)}
+  padding:clamp(36px,6vw,80px) var(--gutter) clamp(28px,4vw,52px)}
 .hero h1{font:400 clamp(60px,11vw,136px)/.9 var(--serif);letter-spacing:-.035em}
 .hero p{margin-top:clamp(18px,2.4vw,28px);max-width:34ch;
   font-size:clamp(17px,1.7vw,20px);line-height:1.55;color:var(--ink-2)}
@@ -128,9 +105,9 @@ a.work:hover .cover{transform:translateY(-6px);
 /* arrivée de la première étagère : le seul moment animé de la page */
 @keyframes rise{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:none}}
 @media (prefers-reduced-motion:no-preference){
-  #idees .shelf>li{animation:rise .8s cubic-bezier(.2,.7,.2,1) both}
-  #idees .shelf>li:nth-child(2){animation-delay:.08s}
-  #idees .shelf>li:nth-child(3){animation-delay:.16s}
+  #poesie .shelf>li{animation:rise .8s cubic-bezier(.2,.7,.2,1) both}
+  #poesie .shelf>li:nth-child(2){animation-delay:.08s}
+  #poesie .shelf>li:nth-child(3){animation-delay:.16s}
 }
 
 /* ───── Pied de page ───── */
