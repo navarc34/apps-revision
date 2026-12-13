@@ -7,9 +7,10 @@ const E=window.RevisionEngine;
 const groups=window.RIMBAUD_DATA.groups;
 const entries=groups.flatMap(g=>g.items);
 function rich(value){return String(value||"").split(/\*([^*]+)\*/g).map((part,i)=>i%2?h("em",{key:i},part):part)}
-function Extra({item}){return item.more||item.image?h("aside",{className:"rimbaud-extra"},h("h3",{},"Pour aller plus loin"),item.more?h("p",{},rich(item.more)):null,item.image?h("figure",{},h("img",{src:item.image.url,alt:item.image.alt,loading:"lazy"}),h("figcaption",{},item.image.alt," · ",h("a",{href:item.image.source,target:"_blank",rel:"noopener noreferrer"},"Source et droits"))):null):null}
+function Extra({item}){return item.more||item.image?h("aside",{className:"rimbaud-extra"},h("h3",{},"Pour aller plus loin"),item.more?h("p",{},rich(item.more)):null,item.image?h("figure",{},h("img",{src:item.image.url,alt:item.image.alt,loading:"lazy",referrerPolicy:"no-referrer",onError:e=>{e.currentTarget.hidden=true}}),h("figcaption",{},item.image.alt," · ",h("a",{href:item.image.source,target:"_blank",rel:"noopener noreferrer"},"Source et droits"))):null):null}
 function CurrentExercise({item,onAnswer}){
  const [choice,setChoice]=useState(null);
+ const [options]=useState(()=>item.type==="quiz"?shuffle(item.choices.map((label,i)=>({label,correct:i===item.correct}))):[]);
  const [revealed,setRevealed]=useState(false);
  const answer=ok=>{if(choice!==null)return;setChoice(ok);onAnswer(ok)};
  if(item.type==="flash"||item.type==="cit"){
@@ -25,7 +26,7 @@ function CurrentExercise({item,onAnswer}){
  if(item.type==="quiz")return h("div",{className:"v2-question"},
    h("div",{className:"v2-question-label"},"QUIZ"),
    h("p",{className:"v2-question-text"},rich(item.q)),
-   h("div",{className:"v2-options"},...(item.choices||[]).map((o,i)=>h("button",{key:i,disabled:choice!==null,onClick:()=>answer(i===item.correct),className:choice!==null&&i===item.correct?"v2-correct":""},rich(o)))),
+   h("div",{className:"v2-options"},...options.map((o,i)=>h("button",{key:i,disabled:choice!==null,onClick:()=>answer(o.correct),className:choice!==null&&o.correct?"v2-correct":""},rich(o.label)))),
    choice!==null?h("div",{},h("div",{className:"v2-feedback"},rich(item.why)),h(Extra,{item})):null
  );
  return h("div",{className:"v2-question"},
@@ -44,7 +45,7 @@ function Daily({items,record,exit,title}){
  const current=items[index];
  const next=()=>{if(index===items.length-1)setFinished(true);else{setIndex(index+1);setResult(null)}window.scrollTo(0,0)};
  if(finished)return h("div",{className:"v2-hero"},h("div",{className:"v2-eyebrow"},"SESSION TERMINÉE"),h("h2",{},"Révision terminée"),
-   h("p",{},correct+ activités réussies sur "+items.length+". Les erreurs reviendront en priorité dans les prochaines sessions."),
+   h("p",{},correct+" activités réussies sur "+items.length+". Les erreurs reviendront en priorité dans les prochaines sessions."),
    h("button",{className:"v2-primary",onClick:exit},"Revenir à la rubrique"));
  return h("div",{},
    h("div",{className:"v2-session-top"},h("button",{onClick:exit},"← Quitter la révision"),h("span",{},(index+1)+" / "+items.length+" activités")),
