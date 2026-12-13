@@ -208,18 +208,6 @@ window.RIMBAUD_DATA = {
           "themeIds": []
         },
         {
-          "q": "Rimbaud a-t-il choisi le titre *Cahiers de Douai* ?",
-          "a": "Non : c’est un titre éditorial, lié aux manuscrits confiés à Douai.",
-          "tag": "Le recueil",
-          "tags": [
-            "Le recueil"
-          ],
-          "id": "rimbaud-titre",
-          "type": "flash",
-          "more": "Un titre éditorial est choisi lors de la publication ou de la présentation d’un texte, et non nécessairement par son auteur.",
-          "themeIds": []
-        },
-        {
           "q": "Combien de sonnets compte le recueil ?",
           "a": "Douze.",
           "tag": "Le recueil",
@@ -597,6 +585,190 @@ window.RIMBAUD_DATA = {
             "creation"
           ]
         },
+        {
+          "tag": "Les 22 poèmes",
+          "tags": [
+            "Les 22 poèmes"
+          ],
+          "id": "rimbaud-c1",
+          "type": "quiz",
+          "poemNumber": 12,
+          "themeIds": [
+            "amour"
+          ],
+          "q": "« On n’est pas sérieux, quand on a dix-sept ans. »\n\nDe quel poème des *Cahiers de Douai* cet extrait est-il tiré ?",
+          "hint": "Pense à l’adolescence et aux émois amoureux.",
+          "choices": [
+            "« Roman »",
+            "« Première soirée »",
+            "« La Maline »",
+            "« Rêvé pour l’hiver »"
+          ],
+          "correct": 0,
+          "why": "« Roman »."
+        },
+        {
+          "tag": "Les 22 poèmes",
+          "tags": [
+            "Les 22 poèmes"
+          ],
+          "id": "rimbaud-c2",
+          "type": "quiz",
+          "poemNumber": 5,
+          "themeIds": [
+            "mythologie",
+            "mort"
+          ],
+          "q": "« La blanche Ophélia flotte comme un grand lys »\n\nDe quel poème des *Cahiers de Douai* cet extrait est-il tiré ?",
+          "hint": "Le prénom constitue un indice.",
+          "choices": [
+            "« Le Dormeur du val »",
+            "« Ophélie »",
+            "« Sensation »",
+            "« Soleil et chair »"
+          ],
+          "correct": 1,
+          "why": "« Ophélie ». *Hamlet*, de Shakespeare."
+        },
+        {
+          "tag": "Les 22 poèmes",
+          "tags": [
+            "Les 22 poèmes"
+          ],
+          "id": "rimbaud-c3",
+          "type": "quiz",
+          "poemNumber": 22,
+          "themeIds": [
+            "nature",
+            "creation"
+          ],
+          "q": "« Mon auberge était à la Grande-Ourse. »\n\nDe quel poème des *Cahiers de Douai* cet extrait est-il tiré ?",
+          "hint": "Le ciel étoilé tient lieu d’abri.",
+          "choices": [
+            "« Au Cabaret-Vert »",
+            "« Rêvé pour l’hiver »",
+            "« Ma Bohème »",
+            "« Sensation »"
+          ],
+          "correct": 2,
+          "why": "« Ma Bohème » (Fantaisie)."
+        },
+        {
+          "tag": "Les 22 poèmes",
+          "tags": [
+            "Les 22 poèmes"
+          ],
+          "id": "rimbaud-c4",
+          "type": "quiz",
+          "poemNumber": 2,
+          "themeIds": [
+            "nature",
+            "quotidien"
+          ],
+          "q": "« Mais l’amour infini me montera dans l’âme »\n\nDe quel poème des *Cahiers de Douai* cet extrait est-il tiré ?",
+          "hint": "La nature est source de bonheur.",
+          "choices": [
+            "« Soleil et chair »",
+            "« Ma Bohème »",
+            "« Roman »",
+            "« Sensation »"
+          ],
+          "correct": 3,
+          "why": "« Sensation »."
+        }
+      ],
+      "themes": [
+        {
+          "id": "nature",
+          "title": "Nature et liberté",
+          "description": "La marche, les fugues, le vagabondage et la nature.",
+          "poems": [
+            2,
+            4,
+            22
+          ]
+        },
+        {
+          "id": "amour",
+          "title": "Amour et sensualité",
+          "description": "La jeunesse, la séduction et le désir.",
+          "poems": [
+            1,
+            9,
+            12,
+            16,
+            19
+          ]
+        },
+        {
+          "id": "guerre",
+          "title": "Guerre et pouvoir politique",
+          "description": "La révolte, la violence et la propagande.",
+          "poems": [
+            3,
+            13,
+            14,
+            15,
+            17,
+            20
+          ]
+        },
+        {
+          "id": "societe",
+          "title": "Critique sociale et religieuse",
+          "description": "La bourgeoisie, la misère et l’hypocrisie.",
+          "poems": [
+            3,
+            7,
+            10,
+            11,
+            14
+          ]
+        },
+        {
+          "id": "mythologie",
+          "title": "Mythologie, beauté et laideur",
+          "description": "Les modèles artistiques et leur détournement.",
+          "poems": [
+            4,
+            5,
+            8
+          ]
+        },
+        {
+          "id": "quotidien",
+          "title": "Le quotidien et les sensations",
+          "description": "Les objets, les lieux et les plaisirs simples.",
+          "poems": [
+            2,
+            18,
+            19,
+            21
+          ]
+        },
+        {
+          "id": "mort",
+          "title": "Mort et souffrance",
+          "description": "Le tragique, le pathétique et le macabre.",
+          "poems": [
+            5,
+            6,
+            14,
+            17
+          ]
+        },
+        {
+          "id": "creation",
+          "title": "Création poétique",
+          "description": "L’imagination et la liberté d’écriture.",
+          "poems": [
+            8,
+            16,
+            22
+          ]
+        }
+      ],
+      "optionalItems": [
         {
           "q": "Une scène de séduction où une jeune fille rit et échange des baisers avec le locuteur. De quel poème s’agit-il ?",
           "choices": [
@@ -1116,201 +1288,6 @@ window.RIMBAUD_DATA = {
             "nature",
             "creation"
           ]
-        },
-        {
-          "s": "Le second cahier comporte sept sonnets.",
-          "v": true,
-          "why": "Les sept poèmes du second ensemble sont des sonnets.",
-          "tag": "Le recueil",
-          "tags": [
-            "Le recueil"
-          ],
-          "id": "rimbaud-v3",
-          "type": "vf",
-          "more": "Les sept sonnets du second ensemble montrent que l’émancipation poétique n’implique pas l’abandon des formes traditionnelles.",
-          "themeIds": []
-        },
-        {
-          "tag": "Les 22 poèmes",
-          "tags": [
-            "Les 22 poèmes"
-          ],
-          "id": "rimbaud-c1",
-          "type": "quiz",
-          "poemNumber": 12,
-          "themeIds": [
-            "amour"
-          ],
-          "q": "« On n’est pas sérieux, quand on a dix-sept ans. »\n\nDe quel poème des *Cahiers de Douai* cet extrait est-il tiré ?",
-          "hint": "Pense à l’adolescence et aux émois amoureux.",
-          "choices": [
-            "« Roman »",
-            "« Première soirée »",
-            "« La Maline »",
-            "« Rêvé pour l’hiver »"
-          ],
-          "correct": 0,
-          "why": "« Roman »."
-        },
-        {
-          "tag": "Les 22 poèmes",
-          "tags": [
-            "Les 22 poèmes"
-          ],
-          "id": "rimbaud-c2",
-          "type": "quiz",
-          "poemNumber": 5,
-          "themeIds": [
-            "mythologie",
-            "mort"
-          ],
-          "q": "« La blanche Ophélia flotte comme un grand lys »\n\nDe quel poème des *Cahiers de Douai* cet extrait est-il tiré ?",
-          "hint": "Le prénom constitue un indice.",
-          "choices": [
-            "« Le Dormeur du val »",
-            "« Ophélie »",
-            "« Sensation »",
-            "« Soleil et chair »"
-          ],
-          "correct": 1,
-          "why": "« Ophélie ». *Hamlet*, de Shakespeare."
-        },
-        {
-          "tag": "Les 22 poèmes",
-          "tags": [
-            "Les 22 poèmes"
-          ],
-          "id": "rimbaud-c3",
-          "type": "quiz",
-          "poemNumber": 22,
-          "themeIds": [
-            "nature",
-            "creation"
-          ],
-          "q": "« Mon auberge était à la Grande-Ourse. »\n\nDe quel poème des *Cahiers de Douai* cet extrait est-il tiré ?",
-          "hint": "Le ciel étoilé tient lieu d’abri.",
-          "choices": [
-            "« Au Cabaret-Vert »",
-            "« Rêvé pour l’hiver »",
-            "« Ma Bohème »",
-            "« Sensation »"
-          ],
-          "correct": 2,
-          "why": "« Ma Bohème » (Fantaisie)."
-        },
-        {
-          "tag": "Les 22 poèmes",
-          "tags": [
-            "Les 22 poèmes"
-          ],
-          "id": "rimbaud-c4",
-          "type": "quiz",
-          "poemNumber": 2,
-          "themeIds": [
-            "nature",
-            "quotidien"
-          ],
-          "q": "« Mais l’amour infini me montera dans l’âme »\n\nDe quel poème des *Cahiers de Douai* cet extrait est-il tiré ?",
-          "hint": "La nature est source de bonheur.",
-          "choices": [
-            "« Soleil et chair »",
-            "« Ma Bohème »",
-            "« Roman »",
-            "« Sensation »"
-          ],
-          "correct": 3,
-          "why": "« Sensation »."
-        }
-      ],
-      "themes": [
-        {
-          "id": "nature",
-          "title": "Nature et liberté",
-          "description": "La marche, les fugues, le vagabondage et la nature.",
-          "poems": [
-            2,
-            4,
-            22
-          ]
-        },
-        {
-          "id": "amour",
-          "title": "Amour et sensualité",
-          "description": "La jeunesse, la séduction et le désir.",
-          "poems": [
-            1,
-            9,
-            12,
-            16,
-            19
-          ]
-        },
-        {
-          "id": "guerre",
-          "title": "Guerre et pouvoir politique",
-          "description": "La révolte, la violence et la propagande.",
-          "poems": [
-            3,
-            13,
-            14,
-            15,
-            17,
-            20
-          ]
-        },
-        {
-          "id": "societe",
-          "title": "Critique sociale et religieuse",
-          "description": "La bourgeoisie, la misère et l’hypocrisie.",
-          "poems": [
-            3,
-            7,
-            10,
-            11,
-            14
-          ]
-        },
-        {
-          "id": "mythologie",
-          "title": "Mythologie, beauté et laideur",
-          "description": "Les modèles artistiques et leur détournement.",
-          "poems": [
-            4,
-            5,
-            8
-          ]
-        },
-        {
-          "id": "quotidien",
-          "title": "Le quotidien et les sensations",
-          "description": "Les objets, les lieux et les plaisirs simples.",
-          "poems": [
-            2,
-            18,
-            19,
-            21
-          ]
-        },
-        {
-          "id": "mort",
-          "title": "Mort et souffrance",
-          "description": "Le tragique, le pathétique et le macabre.",
-          "poems": [
-            5,
-            6,
-            14,
-            17
-          ]
-        },
-        {
-          "id": "creation",
-          "title": "Création poétique",
-          "description": "L’imagination et la liberté d’écriture.",
-          "poems": [
-            8,
-            16,
-            22
-          ]
         }
       ]
     },
@@ -1358,22 +1335,6 @@ window.RIMBAUD_DATA = {
           "more": "Une république est un régime dans lequel le pouvoir n’est pas transmis héréditairement à un monarque. La IIIe République succède au Second Empire."
         },
         {
-          "q": "Quand a lieu la Commune de Paris ?",
-          "a": "Au printemps 1871, après la composition des *Cahiers de Douai*.",
-          "tag": "Contexte",
-          "tags": [
-            "Contexte"
-          ],
-          "id": "rimbaud-commune",
-          "type": "flash",
-          "more": "Du 18 mars au 28 mai 1871, après la défaite française face à la Prusse, des Parisiens se soulèvent contre le gouvernement d’Adolphe Thiers et instaurent un gouvernement révolutionnaire. Les communards défendent notamment la justice sociale et l’émancipation des travailleurs. L’expérience s’achève par la répression de la Semaine sanglante. Rimbaud évoque les événements dans « Chant de guerre parisien », en mai 1871, après les *Cahiers de Douai*.",
-          "image": {
-            "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Barricade%20Paris%201871%20by%20Pierre-Ambrose%20Richebourg.jpg?width=640",
-            "source": "https://commons.wikimedia.org/wiki/File:Barricade_Paris_1871_by_Pierre-Ambrose_Richebourg.jpg",
-            "alt": "Barricade à l’angle de la place de l’Hôtel-de-Ville et de la rue de Rivoli, avril 1871 — Pierre-Ambrose Richebourg · CC0"
-          }
-        },
-        {
           "q": "Quelles dimensions de la poésie les poètes parnassiens privilégient-ils ?",
           "a": "Le travail du vers et la beauté formelle ; Rimbaud adresse des poèmes à Banville en 1870.",
           "tag": "Contexte",
@@ -1383,22 +1344,6 @@ window.RIMBAUD_DATA = {
           "id": "rimbaud-parnasse",
           "type": "flash",
           "more": "Le Parnasse est aussi le nom d’une montagne grecque associée à Apollon et aux Muses. Le mouvement littéraire privilégie le travail artistique du poème."
-        },
-        {
-          "q": "Quels héritages romantiques trouve-t-on chez Rimbaud ?",
-          "a": "Nature, sentiments, liberté et engagement politique ou social.",
-          "tag": "Contexte",
-          "tags": [
-            "Contexte"
-          ],
-          "id": "rimbaud-romantisme",
-          "type": "flash",
-          "more": "Le romantisme est un mouvement littéraire et artistique du XIXe siècle qui accorde notamment une place importante aux sentiments, à la nature et à la liberté.",
-          "image": {
-            "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Victor%20Hugo%20001.jpg?width=640",
-            "source": "https://commons.wikimedia.org/wiki/File:Victor_Hugo_001.jpg",
-            "alt": "Victor Hugo — Nadar, vers 1884 · Domaine public"
-          }
         },
         {
           "q": "Pourquoi Baudelaire est-il important pour Rimbaud ?",
@@ -1415,225 +1360,6 @@ window.RIMBAUD_DATA = {
             "source": "https://commons.wikimedia.org/wiki/File:%C3%89tienne_Carjat%2C_Portrait_of_Charles_Baudelaire%2C_circa_1862.jpg",
             "alt": "Charles Baudelaire — Étienne Carjat, vers 1862 (domaine public)"
           }
-        },
-        {
-          "q": "Quel auteur Rimbaud admire-t-il notamment ?",
-          "choices": [
-            "Éluard",
-            "Ponge",
-            "Baudelaire",
-            "Camus"
-          ],
-          "correct": 2,
-          "why": "Baudelaire est un modèle majeur pour Rimbaud.",
-          "tag": "Biographie",
-          "tags": [
-            "Biographie"
-          ],
-          "id": "rimbaud-qbio",
-          "type": "quiz",
-          "more": "Charles Baudelaire (1821-1867) renouvelle la poésie française, notamment dans *Les Fleurs du mal* et *Le Spleen de Paris*.",
-          "image": {
-            "url": "https://commons.wikimedia.org/wiki/Special:FilePath/%C3%89tienne_Carjat%2C_Portrait_of_Charles_Baudelaire%2C_circa_1862.jpg?width=640",
-            "source": "https://commons.wikimedia.org/wiki/File:%C3%89tienne_Carjat%2C_Portrait_of_Charles_Baudelaire%2C_circa_1862.jpg",
-            "alt": "Charles Baudelaire — Étienne Carjat, vers 1862 (domaine public)"
-          }
-        },
-        {
-          "q": "Quel régime succède au Second Empire ?",
-          "choices": [
-            "Le Premier Empire",
-            "La IIIe République",
-            "La monarchie de Juillet",
-            "La IVe République"
-          ],
-          "correct": 1,
-          "why": "La République est proclamée le 4 septembre 1870.",
-          "tag": "Contexte",
-          "tags": [
-            "Contexte"
-          ],
-          "id": "rimbaud-qdate",
-          "type": "quiz"
-        },
-        {
-          "s": "Le gouvernement révolutionnaire de la Commune de Paris précède la rédaction des *Cahiers de Douai*.",
-          "v": false,
-          "why": "Faux. Les poèmes des *Cahiers de Douai* datent de 1870 ; la Commune de Paris a lieu du 18 mars au 28 mai 1871.",
-          "tag": "Contexte",
-          "tags": [
-            "Contexte"
-          ],
-          "id": "rimbaud-v2",
-          "type": "vf",
-          "more": "Du 18 mars au 28 mai 1871, après la défaite française face à la Prusse, des Parisiens se soulèvent contre le gouvernement d’Adolphe Thiers et instaurent un gouvernement révolutionnaire. Les communards défendent notamment la justice sociale et l’émancipation des travailleurs. L’expérience s’achève par la répression de la Semaine sanglante. Rimbaud évoque les événements dans « Chant de guerre parisien », en mai 1871, après les *Cahiers de Douai*.",
-          "image": {
-            "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Barricade%20Paris%201871%20by%20Pierre-Ambrose%20Richebourg.jpg?width=640",
-            "source": "https://commons.wikimedia.org/wiki/File:Barricade_Paris_1871_by_Pierre-Ambrose_Richebourg.jpg",
-            "alt": "Barricade à l’angle de la place de l’Hôtel-de-Ville et de la rue de Rivoli, avril 1871 — Pierre-Ambrose Richebourg · CC0"
-          }
-        },
-        {
-          "id": "rimbaud-ctx-coup",
-          "type": "flash",
-          "tag": "Contexte historique et littéraire",
-          "tags": [
-            "Contexte historique et littéraire"
-          ],
-          "q": "Quel événement permet à Louis-Napoléon Bonaparte de conserver le pouvoir en 1851 ?",
-          "a": "Le coup d’État du 2 décembre 1851. Il devient empereur en 1852.",
-          "more": "Louis-Napoléon Bonaparte est élu président de la République en 1848. Son coup d’État met fin à l’ordre constitutionnel de la IIe République.",
-          "image": {
-            "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Napoleon_III_by_Franz_Xaver_Winterhalter.png?width=640",
-            "source": "https://commons.wikimedia.org/wiki/File:Napoleon_III_by_Franz_Xaver_Winterhalter.png",
-            "alt": "Napoléon III — Franz Xaver Winterhalter, 1855 (domaine public)"
-          }
-        },
-        {
-          "id": "rimbaud-ctx-sedan",
-          "type": "flash",
-          "tag": "Contexte historique et littéraire",
-          "tags": [
-            "Contexte historique et littéraire"
-          ],
-          "q": "Quel événement historique se produit à Sedan en septembre 1870 ?",
-          "a": "L’armée française est vaincue ; Napoléon III est fait prisonnier. Le Second Empire s’effondre.",
-          "more": "Sedan est une ville des Ardennes. La capitulation du 2 septembre 1870 précipite la proclamation de la République à Paris.",
-          "image": {
-            "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Napoleon_III_by_Franz_Xaver_Winterhalter.png?width=640",
-            "source": "https://commons.wikimedia.org/wiki/File:Napoleon_III_by_Franz_Xaver_Winterhalter.png",
-            "alt": "Napoléon III — Franz Xaver Winterhalter, 1855 (domaine public)"
-          }
-        },
-        {
-          "id": "rimbaud-ctx-societe",
-          "type": "flash",
-          "tag": "Contexte historique et littéraire",
-          "tags": [
-            "Contexte historique et littéraire"
-          ],
-          "q": "Quelles transformations économiques marquent le Second Empire ?",
-          "a": "L’industrialisation, l’essor du commerce et du chemin de fer, la transformation des villes. Les inégalités sociales demeurent importantes.",
-          "more": "L’industrialisation transforme les modes de production et accélère l’urbanisation. La pauvreté ouvrière demeure une réalité majeure."
-        },
-        {
-          "id": "rimbaud-ctx-banville",
-          "type": "flash",
-          "tag": "Contexte historique et littéraire",
-          "tags": [
-            "Contexte historique et littéraire"
-          ],
-          "q": "À quel poète Rimbaud envoie-t-il trois poèmes en mai 1870 ?",
-          "a": "Théodore de Banville, dans l’espoir de paraître dans *Le Parnasse contemporain*.",
-          "more": "Théodore de Banville (1823-1891) est un poète réputé pour sa maîtrise des formes versifiées. *Le Parnasse contemporain* est un recueil collectif de poésie."
-        },
-        {
-          "id": "rimbaud-ctx-shakespeare",
-          "type": "flash",
-          "tag": "Contexte historique et littéraire",
-          "tags": [
-            "Contexte historique et littéraire"
-          ],
-          "q": "De quelle œuvre littéraire provient le personnage d’« Ophélie » ?",
-          "a": "*Hamlet*, tragédie de William Shakespeare.",
-          "more": "Ophélie est un personnage de *Hamlet*, tragédie de William Shakespeare (1564-1616). Sa mort a inspiré de nombreux artistes, notamment le peintre anglais John Everett Millais.",
-          "image": {
-            "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Millais_-_Ophelia.jpg?width=640",
-            "source": "https://commons.wikimedia.org/wiki/File:Millais_-_Ophelia.jpg",
-            "alt": "Ophélie — John Everett Millais, 1851-1852 (domaine public)"
-          }
-        },
-        {
-          "id": "rimbaud-ctx-moliere",
-          "type": "flash",
-          "tag": "Contexte historique et littéraire",
-          "tags": [
-            "Contexte historique et littéraire"
-          ],
-          "q": "À quel auteur de théâtre fait référence le poème « Le Châtiment de Tartufe » ?",
-          "a": "Molière, auteur de *Tartuffe*, comédie dénonçant l’hypocrisie du faux dévot.",
-          "more": "Un dévot est une personne très attachée à la religion et à ses pratiques. Un faux dévot affiche une piété qui n’est pas sincère. Molière (1622-1673), dramaturge français, dénonce cette hypocrisie dans sa comédie *Tartuffe*.",
-          "image": {
-            "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Pierre_Mignard_-_Portrait_de_Jean-Baptiste_Poquelin_dit_Moli%C3%A8re_(1622-1673)_-_Google_Art_Project_(cropped).png?width=640",
-            "source": "https://commons.wikimedia.org/wiki/File:Pierre_Mignard_-_Portrait_de_Jean-Baptiste_Poquelin_dit_Moli%C3%A8re_(1622-1673)_-_Google_Art_Project_(cropped).png",
-            "alt": "Molière — Pierre Mignard (domaine public)"
-          }
-        },
-        {
-          "id": "rimbaud-ctx-parnasse",
-          "type": "quiz",
-          "tag": "Contexte historique et littéraire",
-          "tags": [
-            "Contexte historique et littéraire"
-          ],
-          "q": "Quelle préoccupation caractérise particulièrement les poètes parnassiens ?",
-          "choices": [
-            "L’improvisation sans travail de la forme",
-            "La recherche de la beauté formelle et le travail du vers",
-            "L’abandon systématique de la poésie en vers",
-            "Le refus de toute référence à l’Antiquité"
-          ],
-          "correct": 1,
-          "why": "Le Parnasse accorde une grande importance à la précision de l’écriture et à la maîtrise des formes.",
-          "more": "Les poètes parnassiens cherchent notamment à se distinguer de l’expression personnelle spontanée en privilégiant la maîtrise technique."
-        },
-        {
-          "id": "rimbaud-ctx-hugo",
-          "type": "quiz",
-          "tag": "Contexte historique et littéraire",
-          "tags": [
-            "Contexte historique et littéraire"
-          ],
-          "q": "Quel écrivain représente notamment le romantisme français ?",
-          "choices": [
-            "Victor Hugo",
-            "Francis Ponge",
-            "Albert Camus",
-            "Guillaume Apollinaire"
-          ],
-          "correct": 0,
-          "why": "Victor Hugo est une figure majeure du romantisme, notamment par le lyrisme et l’engagement politique et social.",
-          "more": "Victor Hugo (1802-1885), auteur des *Contemplations*, s’oppose au pouvoir de Napoléon III et vit de longues années en exil.",
-          "image": {
-            "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Victor%20Hugo%20001.jpg?width=640",
-            "source": "https://commons.wikimedia.org/wiki/File:Victor_Hugo_001.jpg",
-            "alt": "Victor Hugo — Nadar, vers 1884 · Domaine public"
-          }
-        },
-        {
-          "id": "rimbaud-ctx-baudelaire",
-          "type": "quiz",
-          "tag": "Contexte historique et littéraire",
-          "tags": [
-            "Contexte historique et littéraire"
-          ],
-          "q": "Quelle œuvre de Baudelaire, publiée en 1869, est composée de poèmes en prose ?",
-          "choices": [
-            "*Les Contemplations*",
-            "*Alcools*",
-            "*Le Spleen de Paris*",
-            "*Une saison en enfer*"
-          ],
-          "correct": 2,
-          "why": "*Le Spleen de Paris*, aussi appelé *Petits Poèmes en prose*, paraît à titre posthume en 1869.",
-          "more": "Un poème en prose ne comporte pas de vers réguliers : il travaille autrement le rythme, les images et les sonorités.",
-          "image": {
-            "url": "https://commons.wikimedia.org/wiki/Special:FilePath/%C3%89tienne_Carjat%2C_Portrait_of_Charles_Baudelaire%2C_circa_1862.jpg?width=640",
-            "source": "https://commons.wikimedia.org/wiki/File:%C3%89tienne_Carjat%2C_Portrait_of_Charles_Baudelaire%2C_circa_1862.jpg",
-            "alt": "Charles Baudelaire — Étienne Carjat, vers 1862 (domaine public)"
-          }
-        },
-        {
-          "id": "rimbaud-ctx-antique",
-          "type": "vf",
-          "tag": "Contexte historique et littéraire",
-          "tags": [
-            "Contexte historique et littéraire"
-          ],
-          "s": "La culture grecque et latine nourrit certains poèmes de Rimbaud.",
-          "v": true,
-          "why": "« Soleil et chair » et « Vénus anadyomène » mobilisent notamment des références antiques.",
-          "more": "Le paganisme désigne ici les religions polythéistes de l’Antiquité. Rimbaud retrouve dans les divinités grecques et romaines une célébration du corps, de l’amour et de la nature."
         }
       ]
     },
@@ -1642,42 +1368,6 @@ window.RIMBAUD_DATA = {
       "title": "Thèmes et émancipations",
       "description": "Les grands thèmes du recueil, les formes de liberté et les rapprochements entre poèmes.",
       "items": [
-        {
-          "q": "Quel thème rapproche les poèmes « Sensation » et « Ma Bohème » ?",
-          "choices": [
-            "La liberté sur les chemins",
-            "La critique du clergé",
-            "La propagande impériale",
-            "La mémoire des objets"
-          ],
-          "correct": 0,
-          "why": "La nature et l’errance nourrissent le sentiment de liberté.",
-          "tag": "Émancipations",
-          "tags": [
-            "Émancipations"
-          ],
-          "id": "rimbaud-qlien1",
-          "type": "quiz",
-          "more": "La bohème désigne un mode de vie libre, souvent associé aux artistes vivant avec peu de moyens. Le poète transforme le manque matériel en richesse de l’imagination."
-        },
-        {
-          "q": "Quel rapprochement thématique est pertinent entre les poèmes « À la musique » et « Les Effarés » ?",
-          "choices": [
-            "Le voyage amoureux",
-            "La mythologie antique",
-            "Le souvenir d’un meuble",
-            "Le contraste entre bourgeoisie et misère"
-          ],
-          "correct": 3,
-          "why": "Les deux poèmes donnent à voir des réalités sociales opposées.",
-          "tag": "Émancipations",
-          "tags": [
-            "Émancipations"
-          ],
-          "id": "rimbaud-qlien2",
-          "type": "quiz",
-          "more": "Un soupirail est une petite ouverture permettant d’éclairer ou d’aérer un sous-sol. Le contraste entre le pain chaud et les enfants affamés rend sensible la misère."
-        },
         {
           "q": "Quel sujet commun rapproche les poèmes « Le Mal » et « Le Dormeur du val » ?",
           "choices": [
@@ -1718,39 +1408,6 @@ window.RIMBAUD_DATA = {
             "source": "https://commons.wikimedia.org/wiki/File:The_Birth_of_Venus_by_Botticelli.jpg",
             "alt": "La Naissance de Vénus — Sandro Botticelli, vers 1485 (domaine public)"
           }
-        },
-        {
-          "s": "Rimbaud peut critiquer la société tout en respectant une forme poétique traditionnelle.",
-          "v": true,
-          "why": "Le sonnet peut accueillir une satire, comme dans « Rages de Césars ».",
-          "tag": "Émancipations",
-          "tags": [
-            "Émancipations"
-          ],
-          "id": "rimbaud-v7",
-          "type": "vf"
-        },
-        {
-          "s": "« Le Mal » aborde uniquement la guerre.",
-          "v": false,
-          "why": "Il dénonce également l’indifférence religieuse.",
-          "tag": "Émancipations",
-          "tags": [
-            "Émancipations"
-          ],
-          "id": "rimbaud-v8",
-          "type": "vf"
-        },
-        {
-          "s": "« Vénus anadyomène » reprend sans la modifier l’image traditionnelle de Vénus.",
-          "v": false,
-          "why": "Le poème détourne l’idéal de beauté.",
-          "tag": "Émancipations",
-          "tags": [
-            "Émancipations"
-          ],
-          "id": "rimbaud-v11",
-          "type": "vf"
         },
         {
           "q": "Comment distinguer l’émancipation dans la vie et l’émancipation dans les arts ?",
@@ -1871,60 +1528,6 @@ window.RIMBAUD_DATA = {
           "a": "**La guerre :** « Le Mal », « Le Dormeur du val ».\n**L’autoritarisme politique :** « Rages de Césars », « Le Forgeron ».\n**Les injustices sociales :** « Les Effarés ».\n**Le conformisme bourgeois :** « À la musique ».\n**L’hypocrisie religieuse :** « Le Châtiment de Tartufe ».\n**L’indifférence religieuse face à la souffrance :** « Le Mal ».\n**La propagande militaire :** « L’Éclatante Victoire de Sarrebrück »."
         },
         {
-          "id": "rimbaud-em-memoire",
-          "type": "quiz",
-          "tag": "Thèmes et émancipations",
-          "tags": [
-            "Thèmes et émancipations"
-          ],
-          "q": "Quel thème domine dans le poème « Le Buffet », qui évoque des objets ordinaires ?",
-          "choices": [
-            "La propagande militaire",
-            "La mémoire et le quotidien",
-            "La révolution politique",
-            "La fugue amoureuse"
-          ],
-          "correct": 1,
-          "why": "Le meuble et les objets qu’il contient suscitent l’évocation du passé.",
-          "more": "Un buffet est un meuble de rangement, notamment pour la vaisselle et le linge. Les objets anciens deviennent les témoins d’un passé familial imaginé."
-        },
-        {
-          "id": "rimbaud-em-guerre",
-          "type": "quiz",
-          "tag": "Thèmes et émancipations",
-          "tags": [
-            "Thèmes et émancipations"
-          ],
-          "q": "Quels deux poèmes proposent des représentations critiques de la guerre ?",
-          "choices": [
-            "« Roman » et « La Maline »",
-            "« Ophélie » et « Le Buffet »",
-            "« Le Mal » et « L’Éclatante Victoire de Sarrebrück »",
-            "« Sensation » et « Première soirée »"
-          ],
-          "correct": 2,
-          "why": "« Le Mal » dénonce la violence des combats ; « L’Éclatante Victoire de Sarrebrück » ridiculise la propagande militaire.",
-          "more": "La propagande cherche à influencer l’opinion. Rimbaud tourne en dérision une image célébrant le succès militaire français de Sarrebrück en août 1870."
-        },
-        {
-          "id": "rimbaud-em-amour-ironie",
-          "type": "quiz",
-          "tag": "Thèmes et émancipations",
-          "tags": [
-            "Thèmes et émancipations"
-          ],
-          "q": "Quel rapprochement thématique est pertinent entre les poèmes « Roman » et « Les Reparties de Nina » ?",
-          "choices": [
-            "L’évocation de l’amour accompagnée d’ironie",
-            "La dénonciation de la guerre",
-            "La critique de la propagande impériale",
-            "La description de meubles anciens"
-          ],
-          "correct": 0,
-          "why": "Les enthousiasmes amoureux sont mis à distance par l’humour ou une chute prosaïque.",
-          "more": "Une repartie est une réponse vive à une parole. Une réponse prosaïque ramène à la réalité ordinaire, par opposition à l’idéalisation poétique."
-        },
-        {
           "id": "rimbaud-em-mythes",
           "type": "quiz",
           "tag": "Thèmes et émancipations",
@@ -1957,29 +1560,6 @@ window.RIMBAUD_DATA = {
           "s": "Un poème peut illustrer plusieurs formes d’émancipation.",
           "v": true,
           "why": "« Ma Bohème » associe notamment la liberté du vagabondage et la création poétique."
-        },
-        {
-          "id": "rimbaud-em-famille",
-          "type": "vf",
-          "tag": "Thèmes et émancipations",
-          "tags": [
-            "Thèmes et émancipations"
-          ],
-          "s": "Tous les poèmes du recueil racontent directement les conflits de Rimbaud avec sa famille.",
-          "v": false,
-          "why": "Les sujets sont variés : guerre, nature, amour, mythologie, objets, satire sociale, etc."
-        },
-        {
-          "id": "rimbaud-em-formes",
-          "type": "vf",
-          "tag": "Thèmes et émancipations",
-          "tags": [
-            "Thèmes et émancipations"
-          ],
-          "s": "L’émancipation créatrice suppose nécessairement d’abandonner le sonnet.",
-          "v": false,
-          "why": "Rimbaud peut détourner les modèles et renouveler le langage à l’intérieur même du sonnet.",
-          "more": "Le sonnet est une forme poétique fixe de 14 vers, traditionnellement répartis en deux quatrains (strophes de quatre vers) et deux tercets (strophes de trois vers). Né en Italie au XIIIe siècle, il se développe en France à la Renaissance, notamment chez Ronsard et Du Bellay. Les *Cahiers de Douai* comptent douze sonnets. Dans « Vénus anadyomène », Rimbaud conserve cette forme tout en détournant les conventions esthétiques."
         }
       ]
     }
@@ -2869,6 +2449,434 @@ window.RIMBAUD_DATA = {
         ],
         "id": "rimbaud-c12",
         "type": "cit"
+      }
+    ],
+    "recueil": [
+      {
+        "q": "Rimbaud a-t-il choisi le titre *Cahiers de Douai* ?",
+        "a": "Non : c’est un titre éditorial, lié aux manuscrits confiés à Douai.",
+        "tag": "Le recueil",
+        "tags": [
+          "Le recueil"
+        ],
+        "id": "rimbaud-titre",
+        "type": "flash",
+        "more": "Un titre éditorial est choisi lors de la publication ou de la présentation d’un texte, et non nécessairement par son auteur.",
+        "themeIds": []
+      },
+      {
+        "s": "Le second cahier comporte sept sonnets.",
+        "v": true,
+        "why": "Les sept poèmes du second ensemble sont des sonnets.",
+        "tag": "Le recueil",
+        "tags": [
+          "Le recueil"
+        ],
+        "id": "rimbaud-v3",
+        "type": "vf",
+        "more": "Les sept sonnets du second ensemble montrent que l’émancipation poétique n’implique pas l’abandon des formes traditionnelles.",
+        "themeIds": []
+      }
+    ],
+    "contexte": [
+      {
+        "q": "Quand a lieu la Commune de Paris ?",
+        "a": "Au printemps 1871, après la composition des *Cahiers de Douai*.",
+        "tag": "Contexte",
+        "tags": [
+          "Contexte"
+        ],
+        "id": "rimbaud-commune",
+        "type": "flash",
+        "more": "Du 18 mars au 28 mai 1871, après la défaite française face à la Prusse, des Parisiens se soulèvent contre le gouvernement d’Adolphe Thiers et instaurent un gouvernement révolutionnaire. Les communards défendent notamment la justice sociale et l’émancipation des travailleurs. L’expérience s’achève par la répression de la Semaine sanglante. Rimbaud évoque les événements dans « Chant de guerre parisien », en mai 1871, après les *Cahiers de Douai*.",
+        "image": {
+          "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Barricade%20Paris%201871%20by%20Pierre-Ambrose%20Richebourg.jpg?width=640",
+          "source": "https://commons.wikimedia.org/wiki/File:Barricade_Paris_1871_by_Pierre-Ambrose_Richebourg.jpg",
+          "alt": "Barricade à l’angle de la place de l’Hôtel-de-Ville et de la rue de Rivoli, avril 1871 — Pierre-Ambrose Richebourg · CC0"
+        }
+      },
+      {
+        "q": "Quels héritages romantiques trouve-t-on chez Rimbaud ?",
+        "a": "Nature, sentiments, liberté et engagement politique ou social.",
+        "tag": "Contexte",
+        "tags": [
+          "Contexte"
+        ],
+        "id": "rimbaud-romantisme",
+        "type": "flash",
+        "more": "Le romantisme est un mouvement littéraire et artistique du XIXe siècle qui accorde notamment une place importante aux sentiments, à la nature et à la liberté.",
+        "image": {
+          "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Victor%20Hugo%20001.jpg?width=640",
+          "source": "https://commons.wikimedia.org/wiki/File:Victor_Hugo_001.jpg",
+          "alt": "Victor Hugo — Nadar, vers 1884 · Domaine public"
+        }
+      },
+      {
+        "q": "Quel auteur Rimbaud admire-t-il notamment ?",
+        "choices": [
+          "Éluard",
+          "Ponge",
+          "Baudelaire",
+          "Camus"
+        ],
+        "correct": 2,
+        "why": "Baudelaire est un modèle majeur pour Rimbaud.",
+        "tag": "Biographie",
+        "tags": [
+          "Biographie"
+        ],
+        "id": "rimbaud-qbio",
+        "type": "quiz",
+        "more": "Charles Baudelaire (1821-1867) renouvelle la poésie française, notamment dans *Les Fleurs du mal* et *Le Spleen de Paris*.",
+        "image": {
+          "url": "https://commons.wikimedia.org/wiki/Special:FilePath/%C3%89tienne_Carjat%2C_Portrait_of_Charles_Baudelaire%2C_circa_1862.jpg?width=640",
+          "source": "https://commons.wikimedia.org/wiki/File:%C3%89tienne_Carjat%2C_Portrait_of_Charles_Baudelaire%2C_circa_1862.jpg",
+          "alt": "Charles Baudelaire — Étienne Carjat, vers 1862 (domaine public)"
+        }
+      },
+      {
+        "q": "Quel régime succède au Second Empire ?",
+        "choices": [
+          "Le Premier Empire",
+          "La IIIe République",
+          "La monarchie de Juillet",
+          "La IVe République"
+        ],
+        "correct": 1,
+        "why": "La République est proclamée le 4 septembre 1870.",
+        "tag": "Contexte",
+        "tags": [
+          "Contexte"
+        ],
+        "id": "rimbaud-qdate",
+        "type": "quiz"
+      },
+      {
+        "s": "Le gouvernement révolutionnaire de la Commune de Paris précède la rédaction des *Cahiers de Douai*.",
+        "v": false,
+        "why": "Faux. Les poèmes des *Cahiers de Douai* datent de 1870 ; la Commune de Paris a lieu du 18 mars au 28 mai 1871.",
+        "tag": "Contexte",
+        "tags": [
+          "Contexte"
+        ],
+        "id": "rimbaud-v2",
+        "type": "vf",
+        "more": "Du 18 mars au 28 mai 1871, après la défaite française face à la Prusse, des Parisiens se soulèvent contre le gouvernement d’Adolphe Thiers et instaurent un gouvernement révolutionnaire. Les communards défendent notamment la justice sociale et l’émancipation des travailleurs. L’expérience s’achève par la répression de la Semaine sanglante. Rimbaud évoque les événements dans « Chant de guerre parisien », en mai 1871, après les *Cahiers de Douai*.",
+        "image": {
+          "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Barricade%20Paris%201871%20by%20Pierre-Ambrose%20Richebourg.jpg?width=640",
+          "source": "https://commons.wikimedia.org/wiki/File:Barricade_Paris_1871_by_Pierre-Ambrose_Richebourg.jpg",
+          "alt": "Barricade à l’angle de la place de l’Hôtel-de-Ville et de la rue de Rivoli, avril 1871 — Pierre-Ambrose Richebourg · CC0"
+        }
+      },
+      {
+        "id": "rimbaud-ctx-coup",
+        "type": "flash",
+        "tag": "Contexte historique et littéraire",
+        "tags": [
+          "Contexte historique et littéraire"
+        ],
+        "q": "Quel événement permet à Louis-Napoléon Bonaparte de conserver le pouvoir en 1851 ?",
+        "a": "Le coup d’État du 2 décembre 1851. Il devient empereur en 1852.",
+        "more": "Louis-Napoléon Bonaparte est élu président de la République en 1848. Son coup d’État met fin à l’ordre constitutionnel de la IIe République.",
+        "image": {
+          "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Napoleon_III_by_Franz_Xaver_Winterhalter.png?width=640",
+          "source": "https://commons.wikimedia.org/wiki/File:Napoleon_III_by_Franz_Xaver_Winterhalter.png",
+          "alt": "Napoléon III — Franz Xaver Winterhalter, 1855 (domaine public)"
+        }
+      },
+      {
+        "id": "rimbaud-ctx-sedan",
+        "type": "flash",
+        "tag": "Contexte historique et littéraire",
+        "tags": [
+          "Contexte historique et littéraire"
+        ],
+        "q": "Quel événement historique se produit à Sedan en septembre 1870 ?",
+        "a": "L’armée française est vaincue ; Napoléon III est fait prisonnier. Le Second Empire s’effondre.",
+        "more": "Sedan est une ville des Ardennes. La capitulation du 2 septembre 1870 précipite la proclamation de la République à Paris.",
+        "image": {
+          "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Napoleon_III_by_Franz_Xaver_Winterhalter.png?width=640",
+          "source": "https://commons.wikimedia.org/wiki/File:Napoleon_III_by_Franz_Xaver_Winterhalter.png",
+          "alt": "Napoléon III — Franz Xaver Winterhalter, 1855 (domaine public)"
+        }
+      },
+      {
+        "id": "rimbaud-ctx-societe",
+        "type": "flash",
+        "tag": "Contexte historique et littéraire",
+        "tags": [
+          "Contexte historique et littéraire"
+        ],
+        "q": "Quelles transformations économiques marquent le Second Empire ?",
+        "a": "L’industrialisation, l’essor du commerce et du chemin de fer, la transformation des villes. Les inégalités sociales demeurent importantes.",
+        "more": "L’industrialisation transforme les modes de production et accélère l’urbanisation. La pauvreté ouvrière demeure une réalité majeure."
+      },
+      {
+        "id": "rimbaud-ctx-banville",
+        "type": "flash",
+        "tag": "Contexte historique et littéraire",
+        "tags": [
+          "Contexte historique et littéraire"
+        ],
+        "q": "À quel poète Rimbaud envoie-t-il trois poèmes en mai 1870 ?",
+        "a": "Théodore de Banville, dans l’espoir de paraître dans *Le Parnasse contemporain*.",
+        "more": "Théodore de Banville (1823-1891) est un poète réputé pour sa maîtrise des formes versifiées. *Le Parnasse contemporain* est un recueil collectif de poésie."
+      },
+      {
+        "id": "rimbaud-ctx-shakespeare",
+        "type": "flash",
+        "tag": "Contexte historique et littéraire",
+        "tags": [
+          "Contexte historique et littéraire"
+        ],
+        "q": "De quelle œuvre littéraire provient le personnage d’« Ophélie » ?",
+        "a": "*Hamlet*, tragédie de William Shakespeare.",
+        "more": "Ophélie est un personnage de *Hamlet*, tragédie de William Shakespeare (1564-1616). Sa mort a inspiré de nombreux artistes, notamment le peintre anglais John Everett Millais.",
+        "image": {
+          "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Millais_-_Ophelia.jpg?width=640",
+          "source": "https://commons.wikimedia.org/wiki/File:Millais_-_Ophelia.jpg",
+          "alt": "Ophélie — John Everett Millais, 1851-1852 (domaine public)"
+        }
+      },
+      {
+        "id": "rimbaud-ctx-moliere",
+        "type": "flash",
+        "tag": "Contexte historique et littéraire",
+        "tags": [
+          "Contexte historique et littéraire"
+        ],
+        "q": "À quel auteur de théâtre fait référence le poème « Le Châtiment de Tartufe » ?",
+        "a": "Molière, auteur de *Tartuffe*, comédie dénonçant l’hypocrisie du faux dévot.",
+        "more": "Un dévot est une personne très attachée à la religion et à ses pratiques. Un faux dévot affiche une piété qui n’est pas sincère. Molière (1622-1673), dramaturge français, dénonce cette hypocrisie dans sa comédie *Tartuffe*.",
+        "image": {
+          "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Pierre_Mignard_-_Portrait_de_Jean-Baptiste_Poquelin_dit_Moli%C3%A8re_(1622-1673)_-_Google_Art_Project_(cropped).png?width=640",
+          "source": "https://commons.wikimedia.org/wiki/File:Pierre_Mignard_-_Portrait_de_Jean-Baptiste_Poquelin_dit_Moli%C3%A8re_(1622-1673)_-_Google_Art_Project_(cropped).png",
+          "alt": "Molière — Pierre Mignard (domaine public)"
+        }
+      },
+      {
+        "id": "rimbaud-ctx-parnasse",
+        "type": "quiz",
+        "tag": "Contexte historique et littéraire",
+        "tags": [
+          "Contexte historique et littéraire"
+        ],
+        "q": "Quelle préoccupation caractérise particulièrement les poètes parnassiens ?",
+        "choices": [
+          "L’improvisation sans travail de la forme",
+          "La recherche de la beauté formelle et le travail du vers",
+          "L’abandon systématique de la poésie en vers",
+          "Le refus de toute référence à l’Antiquité"
+        ],
+        "correct": 1,
+        "why": "Le Parnasse accorde une grande importance à la précision de l’écriture et à la maîtrise des formes.",
+        "more": "Les poètes parnassiens cherchent notamment à se distinguer de l’expression personnelle spontanée en privilégiant la maîtrise technique."
+      },
+      {
+        "id": "rimbaud-ctx-hugo",
+        "type": "quiz",
+        "tag": "Contexte historique et littéraire",
+        "tags": [
+          "Contexte historique et littéraire"
+        ],
+        "q": "Quel écrivain représente notamment le romantisme français ?",
+        "choices": [
+          "Victor Hugo",
+          "Francis Ponge",
+          "Albert Camus",
+          "Guillaume Apollinaire"
+        ],
+        "correct": 0,
+        "why": "Victor Hugo est une figure majeure du romantisme, notamment par le lyrisme et l’engagement politique et social.",
+        "more": "Victor Hugo (1802-1885), auteur des *Contemplations*, s’oppose au pouvoir de Napoléon III et vit de longues années en exil.",
+        "image": {
+          "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Victor%20Hugo%20001.jpg?width=640",
+          "source": "https://commons.wikimedia.org/wiki/File:Victor_Hugo_001.jpg",
+          "alt": "Victor Hugo — Nadar, vers 1884 · Domaine public"
+        }
+      },
+      {
+        "id": "rimbaud-ctx-baudelaire",
+        "type": "quiz",
+        "tag": "Contexte historique et littéraire",
+        "tags": [
+          "Contexte historique et littéraire"
+        ],
+        "q": "Quelle œuvre de Baudelaire, publiée en 1869, est composée de poèmes en prose ?",
+        "choices": [
+          "*Les Contemplations*",
+          "*Alcools*",
+          "*Le Spleen de Paris*",
+          "*Une saison en enfer*"
+        ],
+        "correct": 2,
+        "why": "*Le Spleen de Paris*, aussi appelé *Petits Poèmes en prose*, paraît à titre posthume en 1869.",
+        "more": "Un poème en prose ne comporte pas de vers réguliers : il travaille autrement le rythme, les images et les sonorités.",
+        "image": {
+          "url": "https://commons.wikimedia.org/wiki/Special:FilePath/%C3%89tienne_Carjat%2C_Portrait_of_Charles_Baudelaire%2C_circa_1862.jpg?width=640",
+          "source": "https://commons.wikimedia.org/wiki/File:%C3%89tienne_Carjat%2C_Portrait_of_Charles_Baudelaire%2C_circa_1862.jpg",
+          "alt": "Charles Baudelaire — Étienne Carjat, vers 1862 (domaine public)"
+        }
+      },
+      {
+        "id": "rimbaud-ctx-antique",
+        "type": "vf",
+        "tag": "Contexte historique et littéraire",
+        "tags": [
+          "Contexte historique et littéraire"
+        ],
+        "s": "La culture grecque et latine nourrit certains poèmes de Rimbaud.",
+        "v": true,
+        "why": "« Soleil et chair » et « Vénus anadyomène » mobilisent notamment des références antiques.",
+        "more": "Le paganisme désigne ici les religions polythéistes de l’Antiquité. Rimbaud retrouve dans les divinités grecques et romaines une célébration du corps, de l’amour et de la nature."
+      }
+    ],
+    "emancipations": [
+      {
+        "q": "Quel thème rapproche les poèmes « Sensation » et « Ma Bohème » ?",
+        "choices": [
+          "La liberté sur les chemins",
+          "La critique du clergé",
+          "La propagande impériale",
+          "La mémoire des objets"
+        ],
+        "correct": 0,
+        "why": "La nature et l’errance nourrissent le sentiment de liberté.",
+        "tag": "Émancipations",
+        "tags": [
+          "Émancipations"
+        ],
+        "id": "rimbaud-qlien1",
+        "type": "quiz",
+        "more": "La bohème désigne un mode de vie libre, souvent associé aux artistes vivant avec peu de moyens. Le poète transforme le manque matériel en richesse de l’imagination."
+      },
+      {
+        "q": "Quel rapprochement thématique est pertinent entre les poèmes « À la musique » et « Les Effarés » ?",
+        "choices": [
+          "Le voyage amoureux",
+          "La mythologie antique",
+          "Le souvenir d’un meuble",
+          "Le contraste entre bourgeoisie et misère"
+        ],
+        "correct": 3,
+        "why": "Les deux poèmes donnent à voir des réalités sociales opposées.",
+        "tag": "Émancipations",
+        "tags": [
+          "Émancipations"
+        ],
+        "id": "rimbaud-qlien2",
+        "type": "quiz",
+        "more": "Un soupirail est une petite ouverture permettant d’éclairer ou d’aérer un sous-sol. Le contraste entre le pain chaud et les enfants affamés rend sensible la misère."
+      },
+      {
+        "s": "Rimbaud peut critiquer la société tout en respectant une forme poétique traditionnelle.",
+        "v": true,
+        "why": "Le sonnet peut accueillir une satire, comme dans « Rages de Césars ».",
+        "tag": "Émancipations",
+        "tags": [
+          "Émancipations"
+        ],
+        "id": "rimbaud-v7",
+        "type": "vf"
+      },
+      {
+        "s": "« Le Mal » aborde uniquement la guerre.",
+        "v": false,
+        "why": "Il dénonce également l’indifférence religieuse.",
+        "tag": "Émancipations",
+        "tags": [
+          "Émancipations"
+        ],
+        "id": "rimbaud-v8",
+        "type": "vf"
+      },
+      {
+        "s": "« Vénus anadyomène » reprend sans la modifier l’image traditionnelle de Vénus.",
+        "v": false,
+        "why": "Le poème détourne l’idéal de beauté.",
+        "tag": "Émancipations",
+        "tags": [
+          "Émancipations"
+        ],
+        "id": "rimbaud-v11",
+        "type": "vf"
+      },
+      {
+        "id": "rimbaud-em-memoire",
+        "type": "quiz",
+        "tag": "Thèmes et émancipations",
+        "tags": [
+          "Thèmes et émancipations"
+        ],
+        "q": "Quel thème domine dans le poème « Le Buffet », qui évoque des objets ordinaires ?",
+        "choices": [
+          "La propagande militaire",
+          "La mémoire et le quotidien",
+          "La révolution politique",
+          "La fugue amoureuse"
+        ],
+        "correct": 1,
+        "why": "Le meuble et les objets qu’il contient suscitent l’évocation du passé.",
+        "more": "Un buffet est un meuble de rangement, notamment pour la vaisselle et le linge. Les objets anciens deviennent les témoins d’un passé familial imaginé."
+      },
+      {
+        "id": "rimbaud-em-guerre",
+        "type": "quiz",
+        "tag": "Thèmes et émancipations",
+        "tags": [
+          "Thèmes et émancipations"
+        ],
+        "q": "Quels deux poèmes proposent des représentations critiques de la guerre ?",
+        "choices": [
+          "« Roman » et « La Maline »",
+          "« Ophélie » et « Le Buffet »",
+          "« Le Mal » et « L’Éclatante Victoire de Sarrebrück »",
+          "« Sensation » et « Première soirée »"
+        ],
+        "correct": 2,
+        "why": "« Le Mal » dénonce la violence des combats ; « L’Éclatante Victoire de Sarrebrück » ridiculise la propagande militaire.",
+        "more": "La propagande cherche à influencer l’opinion. Rimbaud tourne en dérision une image célébrant le succès militaire français de Sarrebrück en août 1870."
+      },
+      {
+        "id": "rimbaud-em-amour-ironie",
+        "type": "quiz",
+        "tag": "Thèmes et émancipations",
+        "tags": [
+          "Thèmes et émancipations"
+        ],
+        "q": "Quel rapprochement thématique est pertinent entre les poèmes « Roman » et « Les Reparties de Nina » ?",
+        "choices": [
+          "L’évocation de l’amour accompagnée d’ironie",
+          "La dénonciation de la guerre",
+          "La critique de la propagande impériale",
+          "La description de meubles anciens"
+        ],
+        "correct": 0,
+        "why": "Les enthousiasmes amoureux sont mis à distance par l’humour ou une chute prosaïque.",
+        "more": "Une repartie est une réponse vive à une parole. Une réponse prosaïque ramène à la réalité ordinaire, par opposition à l’idéalisation poétique."
+      },
+      {
+        "id": "rimbaud-em-famille",
+        "type": "vf",
+        "tag": "Thèmes et émancipations",
+        "tags": [
+          "Thèmes et émancipations"
+        ],
+        "s": "Tous les poèmes du recueil racontent directement les conflits de Rimbaud avec sa famille.",
+        "v": false,
+        "why": "Les sujets sont variés : guerre, nature, amour, mythologie, objets, satire sociale, etc."
+      },
+      {
+        "id": "rimbaud-em-formes",
+        "type": "vf",
+        "tag": "Thèmes et émancipations",
+        "tags": [
+          "Thèmes et émancipations"
+        ],
+        "s": "L’émancipation créatrice suppose nécessairement d’abandonner le sonnet.",
+        "v": false,
+        "why": "Rimbaud peut détourner les modèles et renouveler le langage à l’intérieur même du sonnet.",
+        "more": "Le sonnet est une forme poétique fixe de 14 vers, traditionnellement répartis en deux quatrains (strophes de quatre vers) et deux tercets (strophes de trois vers). Né en Italie au XIIIe siècle, il se développe en France à la Renaissance, notamment chez Ronsard et Du Bellay. Les *Cahiers de Douai* comptent douze sonnets. Dans « Vénus anadyomène », Rimbaud conserve cette forme tout en détournant les conventions esthétiques."
       }
     ]
   }
