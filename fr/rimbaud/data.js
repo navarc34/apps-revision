@@ -513,7 +513,7 @@ window.RIMBAUD_DATA = {
           ],
           "id": "rimbaud-poeme-17",
           "type": "flash",
-          "more": "Un val est une petite vallée. La guerre de 1870 constitue le contexte historique du poème, même si le texte ne précise ni la nationalité du soldat ni le lieu du combat.",
+          "more": "Un val est une petite vallée. La guerre de 1870 oppose la France à la Prusse et à ses alliés allemands. Elle constitue le contexte historique du poème, même si le texte ne précise ni la nationalité du soldat ni le lieu du combat.",
           "poemNumber": 17,
           "themeIds": [
             "guerre",
@@ -998,7 +998,7 @@ window.RIMBAUD_DATA = {
           ],
           "id": "rimbaud-reconnaitre-17",
           "type": "quiz",
-          "more": "Un val est une petite vallée. La guerre de 1870 constitue le contexte historique du poème, même si le texte ne précise ni la nationalité du soldat ni le lieu du combat.",
+          "more": "Un val est une petite vallée. La guerre de 1870 oppose la France à la Prusse et à ses alliés allemands. Elle constitue le contexte historique du poème, même si le texte ne précise ni la nationalité du soldat ni le lieu du combat.",
           "poemNumber": 17,
           "themeIds": [
             "guerre",
