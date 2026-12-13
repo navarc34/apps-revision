@@ -196,8 +196,8 @@ window.RIMBAUD_DATA = {
           "themeIds": []
         },
         {
-          "q": "Comment sont répartis les 22 poèmes ?",
-          "a": "15 dans le premier ensemble, 7 dans le second, tous des sonnets.",
+          "q": "Comment sont répartis les 22 poèmes dans le recueil ?",
+          "a": "15 poèmes dans le premier ensemble et 7 dans le second ensemble, qui sont tous des sonnets.",
           "tag": "Le recueil",
           "tags": [
             "Le recueil"
