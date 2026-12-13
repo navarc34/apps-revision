@@ -74,7 +74,7 @@ function Home({progress,open}){
    h("div",{className:"rimbaud-grid"},...groups.map(g=>{
      const stats=E.stats(progress,g.items);
      return h("button",{key:g.id,className:"rimbaud-topic",onClick:()=>open(g.id)},
-       h("div",{className:"rimbaud-topic-top"},h("span",{className:"v2-eyebrow"},g.items.length+" ACTIVITÉS"),h("span",{className:"v2-percent"},stats.mastery+" %")),
+       h("div",{className:"rimbaud-topic-top"},h("span",{className:"v2-eyebrow"},g.items.length+(g.optionalItems?.length?" ACTIVITÉS ESSENTIELLES":" ACTIVITÉS")),h("span",{className:"v2-percent"},stats.mastery+" %")),
        h("h3",{},g.title),h("p",{},g.description),
        h("span",{className:"rimbaud-link"},"Réviser →"));
    }))
@@ -84,9 +84,10 @@ function Topic({group,progress,home,start}){
  const stats=E.stats(progress,group.items);
  return h("section",{className:"v2-section"},
    h("div",{className:"v2-session-top"},h("button",{onClick:home},"← Toutes les rubriques"),null),
-   h("div",{className:"v2-hero"},h("h2",{},group.title),h("p",{},group.description),
+   h("div",{className:"v2-hero"},h("h2",{},group.title),group.optionalItems?.length?h("h3",{},"Révision essentielle"):null,h("p",{},group.description),
      h("div",{className:"v2-metrics"},h("div",{},h("strong",{},stats.seen+" / "+stats.total),h("span",{},"activités réalisées")),h("div",{},h("strong",{},stats.due),h("span",{},"à revoir")),h("div",{},h("strong",{},stats.mastery+" %"),h("span",{},"maîtrise estimée"))),
-     h("button",{className:"v2-primary",onClick:()=>start(group.items,group.title)},group.themes?"Réviser l’intégralité du recueil →":"Commencer la révision →")),
+     h("button",{className:"v2-primary",onClick:()=>start(group.items,group.title)},group.optionalItems?.length?"Commencer la révision essentielle →":group.themes?"Réviser l’intégralité du recueil →":"Commencer la révision →")),
+   group.optionalItems?.length?h("section",{className:"v2-section","aria-labelledby":"optional-title"},h("button",{className:"rimbaud-topic",style:{width:"100%",textAlign:"left"},onClick:()=>start(group.optionalItems,group.title+" · Vérifier ses connaissances")},h("div",{className:"rimbaud-topic-top"},h("span",{className:"v2-eyebrow"},group.optionalItems.length+" QCM FACULTATIFS"),h("span",{className:"v2-percent"},E.stats(progress,group.optionalItems).mastery+" %")),h("h3",{id:"optional-title"},"Vérifier ses connaissances"),h("p",{},"Retrouver les titres des poèmes à partir de leur sujet."),h("span",{className:"rimbaud-link"},"S’entraîner →"))):null,
    group.themes?h("section",{className:"v2-section","aria-labelledby":"themes-title"},h("h2",{id:"themes-title"},"Réviser par thème"),h("div",{className:"rimbaud-grid"},...group.themes.map(t=>{const pool=group.items.filter(x=>x.themeIds?.includes(t.id));const st=E.stats(progress,pool);return h("button",{key:t.id,className:"rimbaud-topic",onClick:()=>start(pool,group.title+" · "+t.title)},h("div",{className:"rimbaud-topic-top"},h("span",{className:"v2-eyebrow"},pool.length+" ACTIVITÉS"),h("span",{className:"v2-percent"},st.mastery+" %")),h("h3",{},t.title),h("p",{},t.description),h("span",{className:"rimbaud-link"},"Réviser →"))}))):null
  );
 }
