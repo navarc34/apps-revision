@@ -1773,7 +1773,7 @@ window.RIMBAUD_DATA = {
           ],
           "id": "rimbaud-v17",
           "type": "vf",
-          "more": "Le sonnet est une forme poétique fixe de 14 vers, traditionnellement répartis en deux quatrains (strophes de quatre vers) et deux tercets (strophes de trois vers). Né en Italie au XIIIe siècle, il se développe en France à la Renaissance, notamment chez Ronsard et Du Bellay. Les *Cahiers de Douai* comptent douze sonnets. Dans « Vénus anadyomène », Rimbaud conserve cette forme tout en détournant les conventions esthétiques."
+          "more": "Le sonnet est une forme poétique fixe de 14 vers, traditionnellement répartis en deux quatrains (strophes de quatre vers) et deux tercets (strophes de trois vers). Né en Italie au XIIIe siècle, il se développe en France à la Renaissance, notamment chez Ronsard et Du Bellay. Les *Cahiers de Douai* comptent douze sonnets. Dans « Vénus anadyomène », Rimbaud conserve cette forme tout en détournant les conventions esthétiques.\n\n**Le Dormeur du val**\n\nC’est un trou de verdure où chante une rivière\nAccrochant follement aux herbes des haillons\nD’argent ; où le soleil, de la montagne fière,\nLuit : c’est un petit val qui mousse de rayons.\n\nUn soldat jeune, bouche ouverte, tête nue,\nEt la nuque baignant dans le frais cresson bleu,\nDort ; il est étendu dans l’herbe, sous la nue,\nPâle dans son lit vert où la lumière pleut.\n\nLes pieds dans les glaïeuls, il dort. Souriant comme\nSourirait un enfant malade, il fait un somme :\nNature, berce-le chaudement : il a froid.\n\nLes parfums ne font pas frissonner sa narine ;\nIl dort dans le soleil, la main sur sa poitrine\nTranquille. Il a deux trous rouges au côté droit.\n\nArthur Rimbaud, octobre 1870 (édition Vanier, 1895).\n\nCe sonnet en alexandrins conserve les deux quatrains et les deux tercets, mais son dernier vers révèle brutalement la mort du soldat."
         },
         {
           "id": "rimbaud-em-definition",
@@ -1857,7 +1857,7 @@ window.RIMBAUD_DATA = {
           "tags": [
             "Thèmes et émancipations"
           ],
-          "q": "Quels thèmes et quelles valeurs Rimbaud célèbre-t-il dans les *Cahiers de Douai* ?",
+          "q": "Donnez des exemples de thèmes et de valeurs que Rimbaud célèbre dans les *Cahiers de Douai* et précisez le nom des poèmes associés.",
           "a": "**La nature :** « Sensation », « Soleil et chair ».\n**La liberté :** « Ma Bohème », « Sensation ».\n**La jeunesse et l’amour :** « Roman », « Première soirée ».\n**Les plaisirs des sens :** « Au Cabaret-Vert ».\n**La création poétique :** « Ma Bohème »."
         },
         {
@@ -1867,7 +1867,7 @@ window.RIMBAUD_DATA = {
           "tags": [
             "Thèmes et émancipations"
           ],
-          "q": "Quels sujets Rimbaud dénonce-t-il dans les *Cahiers de Douai* ?",
+          "q": "Donnez des exemples de sujets que Rimbaud dénonce dans les *Cahiers de Douai* et précisez le nom des poèmes associés.",
           "a": "**La guerre :** « Le Mal », « Le Dormeur du val ».\n**L’autoritarisme politique :** « Rages de Césars », « Le Forgeron ».\n**Les injustices sociales :** « Les Effarés ».\n**Le conformisme bourgeois :** « À la musique ».\n**L’hypocrisie religieuse :** « Le Châtiment de Tartufe ».\n**L’indifférence religieuse face à la souffrance :** « Le Mal ».\n**La propagande militaire :** « L’Éclatante Victoire de Sarrebrück »."
         },
         {
