@@ -85,7 +85,8 @@ function Topic({group,progress,home,start}){
    h("div",{className:"v2-session-top"},h("button",{onClick:home},"← Toutes les rubriques"),null),
    h("div",{className:"v2-hero"},h("h2",{},group.title),h("p",{},group.description),
      h("div",{className:"v2-metrics"},h("div",{},h("strong",{},stats.seen+" / "+stats.total),h("span",{},"activités réalisées")),h("div",{},h("strong",{},stats.due),h("span",{},"à revoir")),h("div",{},h("strong",{},stats.mastery+" %"),h("span",{},"maîtrise estimée"))),
-     h("button",{className:"v2-primary",onClick:()=>start(group.items)},"Commencer la révision →"))
+     h("button",{className:"v2-primary",onClick:()=>start(group.items,group.title)},group.themes?"Réviser l’intégralité du recueil →":"Commencer la révision →")),
+   group.themes?h("section",{className:"v2-section","aria-labelledby":"themes-title"},h("h2",{id:"themes-title"},"Réviser par thème"),h("div",{className:"rimbaud-grid"},...group.themes.map(t=>{const pool=group.items.filter(x=>x.themeIds?.includes(t.id));const st=E.stats(progress,pool);return h("button",{key:t.id,className:"rimbaud-topic",onClick:()=>start(pool,group.title+" · "+t.title)},h("div",{className:"rimbaud-topic-top"},h("span",{className:"v2-eyebrow"},pool.length+" ACTIVITÉS"),h("span",{className:"v2-percent"},st.mastery+" %")),h("h3",{},t.title),h("p",{},t.description),h("span",{className:"rimbaud-link"},"Réviser →"))}))):null
  );
 }
 function App(){
@@ -98,14 +99,14 @@ function App(){
  function record(id,ok){setProgress(prev=>E.record(prev,id,ok))}
  function home(){setSession(null);setTopic(null);scroll()}
  function open(id){setSession(null);setTopic(id);scroll()}
- function start(pool){setSession({items:selectItems(progress,pool)});scroll()}
+ function start(pool,title){setSession({items:selectItems(progress,pool),title});scroll()}
  function end(){setSession(null);scroll()}
  function reset(){if(!confirm("Effacer la progression Rimbaud enregistrée sur cet appareil ?"))return;const d={version:2,items:{},history:[],legacyScores:{}};E.save(d);setProgress(d);home()}
  return h("div",{className:"v2-page"},h("main",{className:"v2-shell"},
    h("header",{className:"v2-header"},h("div",{},h("div",{className:"v2-eyebrow"},"1ʳᵉ · FRANÇAIS"),
      h("a",{href:"../",className:"rimbaud-back"},"← Français"),h("h1",{},h("em",{},"Cahiers de Douai")),h("p",{},"Arthur Rimbaud · Parcours « Émancipations créatrices »")),
      h("div",{className:"v2-header-ring"},h("strong",{className:"v2-percent"},overview.mastery+" %"),h("small",{},"maîtrise globale"))),
-   session?h(Daily,{items:session.items,record,exit:end,title:group.title}):group?h(Topic,{group,progress,home,start}):h(Home,{progress,open}),
+   session?h(Daily,{items:session.items,record,exit:end,title:session.title}):group?h(Topic,{group,progress,home,start}):h(Home,{progress,open}),
    h("footer",{className:"v2-footer"},h("span",{},"Révision autonome · Progression conservée sur cet appareil"),h("button",{onClick:reset},"Réinitialiser ma progression"))
  ));
 }
