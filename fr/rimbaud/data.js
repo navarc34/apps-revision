@@ -1,4 +1,4 @@
-/* Rimbaud — V1 thématique enrichie ; illustrations Commons, domaine public. */
+/* Rimbaud — V1 thématique enrichie ; illustrations Commons. */
 window.RIMBAUD_DATA = {
   "groups": [
     {
@@ -211,7 +211,7 @@ window.RIMBAUD_DATA = {
           ],
           "id": "rimbaud-sonnets",
           "type": "flash",
-          "more": "Le sonnet est une forme héritée de la Renaissance. Rimbaud la conserve tout en renouvelant les sujets et le langage."
+          "more": "Le sonnet est une forme poétique fixe de 14 vers, traditionnellement répartis en deux quatrains (strophes de quatre vers) et deux tercets (strophes de trois vers). Né en Italie au XIIIe siècle, il se développe en France à la Renaissance, notamment chez Ronsard et Du Bellay. Les *Cahiers de Douai* comptent douze sonnets. Dans « Vénus anadyomène », Rimbaud conserve cette forme tout en détournant les conventions esthétiques."
         },
         {
           "q": "Que raconte ou évoque le poème « Première soirée » ?",
@@ -1018,7 +1018,7 @@ window.RIMBAUD_DATA = {
           ],
           "id": "rimbaud-commune",
           "type": "flash",
-          "more": "La Commune de Paris est une expérience de gouvernement insurrectionnel à Paris, de mars à mai 1871. Elle est postérieure aux manuscrits de Douai."
+          "more": "Du 18 mars au 28 mai 1871, après la défaite française face à la Prusse, des Parisiens se soulèvent contre le gouvernement d’Adolphe Thiers et instaurent un gouvernement révolutionnaire. Les communards défendent notamment la justice sociale et l’émancipation des travailleurs. L’expérience s’achève par la répression de la Semaine sanglante. Rimbaud évoque les événements dans « Chant de guerre parisien », en mai 1871, après les *Cahiers de Douai*."
         },
         {
           "q": "Que privilégient les poètes parnassiens ?",
@@ -1101,13 +1101,14 @@ window.RIMBAUD_DATA = {
         {
           "s": "La Commune de Paris précède la rédaction des *Cahiers de Douai*.",
           "v": false,
-          "why": "Elle a lieu en 1871.",
+          "why": "Faux. Les poèmes des *Cahiers de Douai* datent de 1870 ; la Commune de Paris a lieu du 18 mars au 28 mai 1871.",
           "tag": "Contexte",
           "tags": [
             "Contexte"
           ],
           "id": "rimbaud-v2",
-          "type": "vf"
+          "type": "vf",
+          "more": "Du 18 mars au 28 mai 1871, après la défaite française face à la Prusse, des Parisiens se soulèvent contre le gouvernement d’Adolphe Thiers et instaurent un gouvernement révolutionnaire. Les communards défendent notamment la justice sociale et l’émancipation des travailleurs. L’expérience s’achève par la répression de la Semaine sanglante. Rimbaud évoque les événements dans « Chant de guerre parisien », en mai 1871, après les *Cahiers de Douai*."
         },
         {
           "id": "rimbaud-ctx-coup",
@@ -1384,25 +1385,27 @@ window.RIMBAUD_DATA = {
           "type": "vf"
         },
         {
-          "q": "Comment distinguer émancipation dans la vie et dans l’art ?",
-          "a": "La première touche aux contraintes vécues ; la seconde concerne les choix d’écriture et les modèles littéraires.",
+          "q": "Comment distinguer l’émancipation dans la vie et l’émancipation dans les arts ?",
+          "a": "**Émancipation dans la vie :** se libérer des contraintes familiales, sociales, politiques ou religieuses pour vivre et penser librement.\n\n**Émancipation dans les arts :** s’affranchir des conventions artistiques et littéraires pour inventer de nouvelles manières de créer.",
           "tag": "Émancipations",
           "tags": [
             "Émancipations"
           ],
           "id": "rimbaud-expert2",
-          "type": "flash"
+          "type": "flash",
+          "more": "Les fugues de Rimbaud témoignent de son désir d’indépendance. Dans « Vénus anadyomène », il détourne les modèles traditionnels de beauté ; dans « Ma Bohème », il transforme le vagabondage en expérience créatrice."
         },
         {
-          "s": "Les *Cahiers de Douai* témoignent d’une rupture complète avec toute tradition.",
+          "s": "Les *Cahiers de Douai* témoignent d’une rupture complète avec les traditions poétiques et esthétiques.",
           "v": false,
-          "why": "Ils associent maîtrise des formes héritées et audaces.",
+          "why": "Faux. Rimbaud conserve certaines formes poétiques traditionnelles, notamment le sonnet et l’alexandrin, tout en renouvelant les sujets, le vocabulaire et les représentations de la beauté.",
           "tag": "Émancipations",
           "tags": [
             "Émancipations"
           ],
           "id": "rimbaud-v17",
-          "type": "vf"
+          "type": "vf",
+          "more": "Le sonnet est une forme poétique fixe de 14 vers, traditionnellement répartis en deux quatrains (strophes de quatre vers) et deux tercets (strophes de trois vers). Né en Italie au XIIIe siècle, il se développe en France à la Renaissance, notamment chez Ronsard et Du Bellay. Les *Cahiers de Douai* comptent douze sonnets. Dans « Vénus anadyomène », Rimbaud conserve cette forme tout en détournant les conventions esthétiques."
         },
         {
           "id": "rimbaud-em-definition",
@@ -1477,7 +1480,7 @@ window.RIMBAUD_DATA = {
           ],
           "q": "En quoi consiste l’émancipation poétique du jeune Rimbaud ?",
           "a": "Il renouvelle les sujets, le langage et les modèles de la poésie tout en utilisant encore des formes traditionnelles.",
-          "more": "L’innovation peut naître à l’intérieur d’une forme héritée. Un sonnet peut ainsi accueillir un sujet quotidien, satirique ou provocateur."
+          "more": "Le sonnet est un poème de quatorze vers, traditionnellement répartis en deux quatrains et deux tercets. Rimbaud utilise cette forme héritée pour traiter de sujets quotidiens, satiriques ou provocateurs."
         },
         {
           "id": "rimbaud-em-celebrer",
@@ -1486,8 +1489,8 @@ window.RIMBAUD_DATA = {
           "tags": [
             "Thèmes et émancipations"
           ],
-          "q": "Que célèbre Rimbaud dans les *Cahiers de Douai* ?",
-          "a": "La nature, la liberté, la jeunesse, l’amour et les plaisirs des sens, selon les poèmes."
+          "q": "Quels thèmes et quelles valeurs Rimbaud célèbre-t-il dans les *Cahiers de Douai* ?",
+          "a": "**La nature :** « Sensation », « Soleil et chair ».\n**La liberté :** « Ma Bohème », « Sensation ».\n**La jeunesse et l’amour :** « Roman », « Première soirée ».\n**Les plaisirs des sens :** « Au Cabaret-Vert ».\n**La création poétique :** « Ma Bohème »."
         },
         {
           "id": "rimbaud-em-denoncer",
@@ -1496,8 +1499,8 @@ window.RIMBAUD_DATA = {
           "tags": [
             "Thèmes et émancipations"
           ],
-          "q": "Que dénonce Rimbaud dans le recueil ?",
-          "a": "La guerre, la tyrannie, les injustices sociales, le conformisme et l’hypocrisie religieuse."
+          "q": "Quels sujets Rimbaud dénonce-t-il dans les *Cahiers de Douai* ?",
+          "a": "**La guerre :** « Le Mal », « Le Dormeur du val ».\n**L’autoritarisme politique :** « Rages de Césars », « Le Forgeron ».\n**Les injustices sociales :** « Les Effarés ».\n**Le conformisme bourgeois :** « À la musique ».\n**L’hypocrisie religieuse :** « Le Châtiment de Tartufe ».\n**L’indifférence religieuse face à la souffrance :** « Le Mal ».\n**La propagande militaire :** « L’Éclatante Victoire de Sarrebrück »."
         },
         {
           "id": "rimbaud-em-memoire",
@@ -1506,7 +1509,7 @@ window.RIMBAUD_DATA = {
           "tags": [
             "Thèmes et émancipations"
           ],
-          "q": "Quel thème rapproche particulièrement « Le Buffet » de l’évocation des objets ordinaires ?",
+          "q": "Quel thème domine dans le poème « Le Buffet », qui évoque des objets ordinaires ?",
           "choices": [
             "La propagande militaire",
             "La mémoire et le quotidien",
@@ -1524,7 +1527,7 @@ window.RIMBAUD_DATA = {
           "tags": [
             "Thèmes et émancipations"
           ],
-          "q": "Quels poèmes permettent de rapprocher deux représentations critiques de la guerre ?",
+          "q": "Quels deux poèmes proposent des représentations critiques de la guerre ?",
           "choices": [
             "« Roman » et « La Maline »",
             "« Ophélie » et « Le Buffet »",
@@ -1532,7 +1535,7 @@ window.RIMBAUD_DATA = {
             "« Sensation » et « Première soirée »"
           ],
           "correct": 2,
-          "why": "Le premier dénonce la violence des combats ; le second ridiculise la propagande militaire.",
+          "why": "« Le Mal » dénonce la violence des combats ; « L’Éclatante Victoire de Sarrebrück » ridiculise la propagande militaire.",
           "more": "La propagande cherche à influencer l’opinion. Rimbaud tourne en dérision une image célébrant le succès militaire français de Sarrebrück en août 1870."
         },
         {
@@ -1560,7 +1563,7 @@ window.RIMBAUD_DATA = {
           "tags": [
             "Thèmes et émancipations"
           ],
-          "q": "Quel rapprochement éclaire la diversité des usages de la mythologie chez Rimbaud ?",
+          "q": "Quels deux poèmes illustrent des usages différents de la mythologie chez Rimbaud ?",
           "choices": [
             "« Le Buffet » et « Les Effarés »",
             "« Roman » et « Rages de Césars »",
@@ -1568,7 +1571,7 @@ window.RIMBAUD_DATA = {
             "« Soleil et chair » et « Vénus anadyomène »"
           ],
           "correct": 3,
-          "why": "Le premier célèbre les divinités antiques ; le second détourne un idéal mythologique de beauté.",
+          "why": "« Soleil et chair » célèbre les divinités antiques ; « Vénus anadyomène » détourne un idéal mythologique de beauté.",
           "more": "Anadyomène vient du grec et signifie « qui sort de l’eau ». Vénus, déesse romaine de l’amour et de la beauté, est traditionnellement représentée surgissant de la mer. Rimbaud détourne cet idéal, illustré notamment par Botticelli.",
           "image": {
             "url": "https://commons.wikimedia.org/wiki/Special:FilePath/The_Birth_of_Venus_by_Botticelli.jpg?width=640",
@@ -1607,7 +1610,8 @@ window.RIMBAUD_DATA = {
           ],
           "s": "L’émancipation créatrice suppose nécessairement d’abandonner le sonnet.",
           "v": false,
-          "why": "Rimbaud peut détourner les modèles et renouveler le langage à l’intérieur même du sonnet."
+          "why": "Rimbaud peut détourner les modèles et renouveler le langage à l’intérieur même du sonnet.",
+          "more": "Le sonnet est une forme poétique fixe de 14 vers, traditionnellement répartis en deux quatrains (strophes de quatre vers) et deux tercets (strophes de trois vers). Né en Italie au XIIIe siècle, il se développe en France à la Renaissance, notamment chez Ronsard et Du Bellay. Les *Cahiers de Douai* comptent douze sonnets. Dans « Vénus anadyomène », Rimbaud conserve cette forme tout en détournant les conventions esthétiques."
         }
       ]
     }
