@@ -203,7 +203,8 @@ window.RIMBAUD_DATA = {
             "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Rimbaud-Carjat-02.jpg?width=640",
             "source": "https://commons.wikimedia.org/wiki/File:Rimbaud-Carjat-02.jpg",
             "alt": "Arthur Rimbaud — Étienne Carjat, octobre 1871 · Domaine public"
-          }
+          },
+          "themeIds": []
         },
         {
           "q": "Comment sont répartis les 22 poèmes ?",
@@ -214,7 +215,8 @@ window.RIMBAUD_DATA = {
           ],
           "id": "rimbaud-nombre",
           "type": "flash",
-          "more": "Le sonnet est une forme de quatorze vers, traditionnellement organisée en deux quatrains et deux tercets."
+          "more": "Le sonnet est une forme de quatorze vers, traditionnellement organisée en deux quatrains et deux tercets.",
+          "themeIds": []
         },
         {
           "q": "Rimbaud a-t-il choisi le titre *Cahiers de Douai* ?",
@@ -225,7 +227,8 @@ window.RIMBAUD_DATA = {
           ],
           "id": "rimbaud-titre",
           "type": "flash",
-          "more": "Un titre éditorial est choisi lors de la publication ou de la présentation d’un texte, et non nécessairement par son auteur."
+          "more": "Un titre éditorial est choisi lors de la publication ou de la présentation d’un texte, et non nécessairement par son auteur.",
+          "themeIds": []
         },
         {
           "q": "Combien de sonnets compte le recueil ?",
@@ -236,7 +239,8 @@ window.RIMBAUD_DATA = {
           ],
           "id": "rimbaud-sonnets",
           "type": "flash",
-          "more": "Le sonnet est une forme poétique fixe de 14 vers, traditionnellement répartis en deux quatrains (strophes de quatre vers) et deux tercets (strophes de trois vers). Né en Italie au XIIIe siècle, il se développe en France à la Renaissance, notamment chez Ronsard et Du Bellay. Les *Cahiers de Douai* comptent douze sonnets. Dans « Vénus anadyomène », Rimbaud conserve cette forme tout en détournant les conventions esthétiques."
+          "more": "Le sonnet est une forme poétique fixe de 14 vers, traditionnellement répartis en deux quatrains (strophes de quatre vers) et deux tercets (strophes de trois vers). Né en Italie au XIIIe siècle, il se développe en France à la Renaissance, notamment chez Ronsard et Du Bellay. Les *Cahiers de Douai* comptent douze sonnets. Dans « Vénus anadyomène », Rimbaud conserve cette forme tout en détournant les conventions esthétiques.",
+          "themeIds": []
         },
         {
           "q": "Que raconte ou évoque le poème « Première soirée » ?",
@@ -247,7 +251,11 @@ window.RIMBAUD_DATA = {
           ],
           "id": "rimbaud-poeme-01",
           "type": "flash",
-          "more": "Le locuteur est la voix qui s’exprime dans un poème. Il ne faut pas nécessairement identifier cette voix à l’auteur. La scène amoureuse est racontée avec une liberté de ton qui contraste avec les conventions de la poésie sentimentale."
+          "more": "Le locuteur est la voix qui s’exprime dans un poème. Il ne faut pas nécessairement identifier cette voix à l’auteur. La scène amoureuse est racontée avec une liberté de ton qui contraste avec les conventions de la poésie sentimentale.",
+          "poemNumber": 1,
+          "themeIds": [
+            "amour"
+          ]
         },
         {
           "q": "Que raconte ou évoque le poème « Sensation » ?",
@@ -258,7 +266,12 @@ window.RIMBAUD_DATA = {
           ],
           "id": "rimbaud-poeme-02",
           "type": "flash",
-          "more": "Le bohémien évoque ici une vie itinérante, éloignée des contraintes sociales. Le poème associe les sensations physiques au sentiment de liberté."
+          "more": "Le bohémien évoque ici une vie itinérante, éloignée des contraintes sociales. Le poème associe les sensations physiques au sentiment de liberté.",
+          "poemNumber": 2,
+          "themeIds": [
+            "nature",
+            "quotidien"
+          ]
         },
         {
           "q": "Que raconte ou évoque le poème « Le Forgeron » ?",
@@ -274,7 +287,12 @@ window.RIMBAUD_DATA = {
             "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Portrait-of-Louis-XVI.jpg?width=640",
             "source": "https://commons.wikimedia.org/wiki/File:Portrait-of-Louis-XVI.jpg",
             "alt": "Louis XVI — Joseph-Siffred Duplessis, 1777 · Domaine public"
-          }
+          },
+          "poemNumber": 3,
+          "themeIds": [
+            "guerre",
+            "societe"
+          ]
         },
         {
           "q": "Que raconte ou évoque le poème « Soleil et chair » ?",
@@ -285,7 +303,12 @@ window.RIMBAUD_DATA = {
           ],
           "id": "rimbaud-poeme-04",
           "type": "flash",
-          "more": "Le paganisme désigne ici les religions polythéistes de l’Antiquité. Rimbaud retrouve dans les divinités grecques et romaines une célébration du corps, de l’amour et de la nature."
+          "more": "Le paganisme désigne ici les religions polythéistes de l’Antiquité. Rimbaud retrouve dans les divinités grecques et romaines une célébration du corps, de l’amour et de la nature.",
+          "poemNumber": 4,
+          "themeIds": [
+            "nature",
+            "mythologie"
+          ]
         },
         {
           "q": "Que raconte ou évoque le poème « Ophélie » ?",
@@ -301,7 +324,12 @@ window.RIMBAUD_DATA = {
             "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Millais_-_Ophelia.jpg?width=640",
             "source": "https://commons.wikimedia.org/wiki/File:Millais_-_Ophelia.jpg",
             "alt": "Ophélie — John Everett Millais, 1851-1852 (domaine public)"
-          }
+          },
+          "poemNumber": 5,
+          "themeIds": [
+            "mythologie",
+            "mort"
+          ]
         },
         {
           "q": "Que raconte ou évoque le poème « Bal des pendus » ?",
@@ -312,7 +340,11 @@ window.RIMBAUD_DATA = {
           ],
           "id": "rimbaud-poeme-06",
           "type": "flash",
-          "more": "Une danse macabre représente les morts entraînant les vivants dans une danse : ce motif artistique rappelle depuis le Moyen Âge que tous les êtres humains sont mortels. Le grotesque mêle ici l’effrayant et le comique."
+          "more": "Une danse macabre représente les morts entraînant les vivants dans une danse : ce motif artistique rappelle depuis le Moyen Âge que tous les êtres humains sont mortels. Le grotesque mêle ici l’effrayant et le comique.",
+          "poemNumber": 6,
+          "themeIds": [
+            "mort"
+          ]
         },
         {
           "q": "Que raconte ou évoque le poème « Le Châtiment de Tartufe » ?",
@@ -328,7 +360,11 @@ window.RIMBAUD_DATA = {
             "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Pierre_Mignard_-_Portrait_de_Jean-Baptiste_Poquelin_dit_Moli%C3%A8re_(1622-1673)_-_Google_Art_Project_(cropped).png?width=640",
             "source": "https://commons.wikimedia.org/wiki/File:Pierre_Mignard_-_Portrait_de_Jean-Baptiste_Poquelin_dit_Moli%C3%A8re_(1622-1673)_-_Google_Art_Project_(cropped).png",
             "alt": "Molière — Pierre Mignard (domaine public)"
-          }
+          },
+          "poemNumber": 7,
+          "themeIds": [
+            "societe"
+          ]
         },
         {
           "q": "Que raconte ou évoque le poème « Vénus anadyomène » ?",
@@ -344,7 +380,12 @@ window.RIMBAUD_DATA = {
             "url": "https://commons.wikimedia.org/wiki/Special:FilePath/The_Birth_of_Venus_by_Botticelli.jpg?width=640",
             "source": "https://commons.wikimedia.org/wiki/File:The_Birth_of_Venus_by_Botticelli.jpg",
             "alt": "La Naissance de Vénus — Sandro Botticelli, vers 1485 (domaine public)"
-          }
+          },
+          "poemNumber": 8,
+          "themeIds": [
+            "mythologie",
+            "creation"
+          ]
         },
         {
           "q": "Que raconte ou évoque le poème « Les Reparties de Nina » ?",
@@ -355,7 +396,11 @@ window.RIMBAUD_DATA = {
           ],
           "id": "rimbaud-poeme-09",
           "type": "flash",
-          "more": "Une repartie est une réponse vive à une parole. Une réponse prosaïque ramène à la réalité ordinaire, par opposition à l’idéalisation poétique."
+          "more": "Une repartie est une réponse vive à une parole. Une réponse prosaïque ramène à la réalité ordinaire, par opposition à l’idéalisation poétique.",
+          "poemNumber": 9,
+          "themeIds": [
+            "amour"
+          ]
         },
         {
           "q": "Que raconte ou évoque le poème « À la musique » ?",
@@ -366,7 +411,11 @@ window.RIMBAUD_DATA = {
           ],
           "id": "rimbaud-poeme-10",
           "type": "flash",
-          "more": "La bourgeoisie désigne ici les milieux relativement aisés et attachés à leur position sociale. La caricature accentue certains traits pour rendre un personnage ridicule."
+          "more": "La bourgeoisie désigne ici les milieux relativement aisés et attachés à leur position sociale. La caricature accentue certains traits pour rendre un personnage ridicule.",
+          "poemNumber": 10,
+          "themeIds": [
+            "societe"
+          ]
         },
         {
           "q": "Que raconte ou évoque le poème « Les Effarés » ?",
@@ -377,7 +426,11 @@ window.RIMBAUD_DATA = {
           ],
           "id": "rimbaud-poeme-11",
           "type": "flash",
-          "more": "Un soupirail est une petite ouverture permettant d’éclairer ou d’aérer un sous-sol. Le contraste entre le pain chaud et les enfants affamés rend sensible la misère."
+          "more": "Un soupirail est une petite ouverture permettant d’éclairer ou d’aérer un sous-sol. Le contraste entre le pain chaud et les enfants affamés rend sensible la misère.",
+          "poemNumber": 11,
+          "themeIds": [
+            "societe"
+          ]
         },
         {
           "q": "Que raconte ou évoque le poème « Roman » ?",
@@ -388,7 +441,11 @@ window.RIMBAUD_DATA = {
           ],
           "id": "rimbaud-poeme-12",
           "type": "flash",
-          "more": "Le titre joue avec le mot roman, qui désigne notamment un récit et peut évoquer une aventure sentimentale. L’ironie met à distance les grandes déclarations amoureuses."
+          "more": "Le titre joue avec le mot roman, qui désigne notamment un récit et peut évoquer une aventure sentimentale. L’ironie met à distance les grandes déclarations amoureuses.",
+          "poemNumber": 12,
+          "themeIds": [
+            "amour"
+          ]
         },
         {
           "q": "Que raconte ou évoque le poème « Morts de Quatre-vingt-douze… » ?",
@@ -399,7 +456,11 @@ window.RIMBAUD_DATA = {
           ],
           "id": "rimbaud-poeme-13",
           "type": "flash",
-          "more": "Les années 1792 et 1793 renvoient à la Révolution française et à la défense de la jeune République. Rimbaud oppose cet héritage révolutionnaire à son utilisation par les partisans de l’Empire."
+          "more": "Les années 1792 et 1793 renvoient à la Révolution française et à la défense de la jeune République. Rimbaud oppose cet héritage révolutionnaire à son utilisation par les partisans de l’Empire.",
+          "poemNumber": 13,
+          "themeIds": [
+            "guerre"
+          ]
         },
         {
           "q": "Que raconte ou évoque le poème « Le Mal » ?",
@@ -410,7 +471,13 @@ window.RIMBAUD_DATA = {
           ],
           "id": "rimbaud-poeme-14",
           "type": "flash",
-          "more": "La guerre franco-prussienne éclate en juillet 1870. Le poème oppose la souffrance des combattants à la richesse du culte, ce qui nourrit une critique religieuse."
+          "more": "La guerre franco-prussienne éclate en juillet 1870. Le poème oppose la souffrance des combattants à la richesse du culte, ce qui nourrit une critique religieuse.",
+          "poemNumber": 14,
+          "themeIds": [
+            "guerre",
+            "societe",
+            "mort"
+          ]
         },
         {
           "q": "Que raconte ou évoque le poème « Rages de Césars » ?",
@@ -426,7 +493,11 @@ window.RIMBAUD_DATA = {
             "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Napoleon_III_by_Franz_Xaver_Winterhalter.png?width=640",
             "source": "https://commons.wikimedia.org/wiki/File:Napoleon_III_by_Franz_Xaver_Winterhalter.png",
             "alt": "Napoléon III — Franz Xaver Winterhalter, 1855 (domaine public)"
-          }
+          },
+          "poemNumber": 15,
+          "themeIds": [
+            "guerre"
+          ]
         },
         {
           "q": "Que raconte ou évoque le poème « Rêvé pour l’hiver » ?",
@@ -437,7 +508,12 @@ window.RIMBAUD_DATA = {
           ],
           "id": "rimbaud-poeme-16",
           "type": "flash",
-          "more": "Le chemin de fer se développe fortement au XIXe siècle. Le wagon, objet moderne et quotidien, devient ici le cadre d’une rêverie amoureuse."
+          "more": "Le chemin de fer se développe fortement au XIXe siècle. Le wagon, objet moderne et quotidien, devient ici le cadre d’une rêverie amoureuse.",
+          "poemNumber": 16,
+          "themeIds": [
+            "amour",
+            "creation"
+          ]
         },
         {
           "q": "Que raconte ou évoque le poème « Le Dormeur du val » ?",
@@ -448,7 +524,12 @@ window.RIMBAUD_DATA = {
           ],
           "id": "rimbaud-poeme-17",
           "type": "flash",
-          "more": "Un val est une petite vallée. La guerre de 1870 constitue le contexte historique du poème, même si le texte ne précise ni la nationalité du soldat ni le lieu du combat."
+          "more": "Un val est une petite vallée. La guerre de 1870 constitue le contexte historique du poème, même si le texte ne précise ni la nationalité du soldat ni le lieu du combat.",
+          "poemNumber": 17,
+          "themeIds": [
+            "guerre",
+            "mort"
+          ]
         },
         {
           "q": "Que raconte ou évoque le poème « Au Cabaret-Vert » ?",
@@ -459,7 +540,11 @@ window.RIMBAUD_DATA = {
           ],
           "id": "rimbaud-poeme-18",
           "type": "flash",
-          "more": "Un cabaret désigne ici une auberge où l’on peut boire et manger. Charleroi se situe en Belgique : cette halte s’inscrit dans l’univers des fugues et des voyages de Rimbaud."
+          "more": "Un cabaret désigne ici une auberge où l’on peut boire et manger. Charleroi se situe en Belgique : cette halte s’inscrit dans l’univers des fugues et des voyages de Rimbaud.",
+          "poemNumber": 18,
+          "themeIds": [
+            "quotidien"
+          ]
         },
         {
           "q": "Que raconte ou évoque le poème « La Maline » ?",
@@ -470,7 +555,12 @@ window.RIMBAUD_DATA = {
           ],
           "id": "rimbaud-poeme-19",
           "type": "flash",
-          "more": "Le titre désigne une jeune femme rusée ou espiègle. Le poème transforme une scène ordinaire d’auberge en jeu de séduction."
+          "more": "Le titre désigne une jeune femme rusée ou espiègle. Le poème transforme une scène ordinaire d’auberge en jeu de séduction.",
+          "poemNumber": 19,
+          "themeIds": [
+            "amour",
+            "quotidien"
+          ]
         },
         {
           "q": "Que raconte ou évoque le poème « L’Éclatante Victoire de Sarrebrück » ?",
@@ -481,7 +571,11 @@ window.RIMBAUD_DATA = {
           ],
           "id": "rimbaud-poeme-20",
           "type": "flash",
-          "more": "La propagande cherche à influencer l’opinion. Rimbaud tourne en dérision une image célébrant le succès militaire français de Sarrebrück en août 1870."
+          "more": "La propagande cherche à influencer l’opinion. Rimbaud tourne en dérision une image célébrant le succès militaire français de Sarrebrück en août 1870.",
+          "poemNumber": 20,
+          "themeIds": [
+            "guerre"
+          ]
         },
         {
           "q": "Que raconte ou évoque le poème « Le Buffet » ?",
@@ -492,7 +586,11 @@ window.RIMBAUD_DATA = {
           ],
           "id": "rimbaud-poeme-21",
           "type": "flash",
-          "more": "Un buffet est un meuble de rangement, notamment pour la vaisselle et le linge. Les objets anciens deviennent les témoins d’un passé familial imaginé."
+          "more": "Un buffet est un meuble de rangement, notamment pour la vaisselle et le linge. Les objets anciens deviennent les témoins d’un passé familial imaginé.",
+          "poemNumber": 21,
+          "themeIds": [
+            "quotidien"
+          ]
         },
         {
           "q": "Que raconte ou évoque le poème « Ma Bohème » ?",
@@ -503,7 +601,12 @@ window.RIMBAUD_DATA = {
           ],
           "id": "rimbaud-poeme-22",
           "type": "flash",
-          "more": "La bohème désigne un mode de vie libre, souvent associé aux artistes vivant avec peu de moyens. Le poète transforme le manque matériel en richesse de l’imagination."
+          "more": "La bohème désigne un mode de vie libre, souvent associé aux artistes vivant avec peu de moyens. Le poète transforme le manque matériel en richesse de l’imagination.",
+          "poemNumber": 22,
+          "themeIds": [
+            "nature",
+            "creation"
+          ]
         },
         {
           "q": "Une scène de séduction où une jeune fille rit et échange des baisers avec le locuteur. De quel poème s’agit-il ?",
@@ -521,7 +624,11 @@ window.RIMBAUD_DATA = {
           ],
           "id": "rimbaud-reconnaitre-01",
           "type": "quiz",
-          "more": "Le locuteur est la voix qui s’exprime dans un poème. Il ne faut pas nécessairement identifier cette voix à l’auteur. La scène amoureuse est racontée avec une liberté de ton qui contraste avec les conventions de la poésie sentimentale."
+          "more": "Le locuteur est la voix qui s’exprime dans un poème. Il ne faut pas nécessairement identifier cette voix à l’auteur. La scène amoureuse est racontée avec une liberté de ton qui contraste avec les conventions de la poésie sentimentale.",
+          "poemNumber": 1,
+          "themeIds": [
+            "amour"
+          ]
         },
         {
           "q": "Une promenade estivale rêvée, au contact de l’herbe et du vent. De quel poème s’agit-il ?",
@@ -539,7 +646,12 @@ window.RIMBAUD_DATA = {
           ],
           "id": "rimbaud-reconnaitre-02",
           "type": "quiz",
-          "more": "Le bohémien évoque ici une vie itinérante, éloignée des contraintes sociales. Le poème associe les sensations physiques au sentiment de liberté."
+          "more": "Le bohémien évoque ici une vie itinérante, éloignée des contraintes sociales. Le poème associe les sensations physiques au sentiment de liberté.",
+          "poemNumber": 2,
+          "themeIds": [
+            "nature",
+            "quotidien"
+          ]
         },
         {
           "q": "Un forgeron interpelle Louis XVI et dénonce les injustices subies par le peuple. De quel poème s’agit-il ?",
@@ -562,7 +674,12 @@ window.RIMBAUD_DATA = {
             "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Portrait-of-Louis-XVI.jpg?width=640",
             "source": "https://commons.wikimedia.org/wiki/File:Portrait-of-Louis-XVI.jpg",
             "alt": "Louis XVI — Joseph-Siffred Duplessis, 1777 · Domaine public"
-          }
+          },
+          "poemNumber": 3,
+          "themeIds": [
+            "guerre",
+            "societe"
+          ]
         },
         {
           "q": "Une célébration de la nature féconde, de l’amour et des divinités antiques. De quel poème s’agit-il ?",
@@ -580,7 +697,12 @@ window.RIMBAUD_DATA = {
           ],
           "id": "rimbaud-reconnaitre-04",
           "type": "quiz",
-          "more": "Le paganisme désigne ici les religions polythéistes de l’Antiquité. Rimbaud retrouve dans les divinités grecques et romaines une célébration du corps, de l’amour et de la nature."
+          "more": "Le paganisme désigne ici les religions polythéistes de l’Antiquité. Rimbaud retrouve dans les divinités grecques et romaines une célébration du corps, de l’amour et de la nature.",
+          "poemNumber": 4,
+          "themeIds": [
+            "nature",
+            "mythologie"
+          ]
         },
         {
           "q": "Une jeune femme noyée flotte sur l’eau ; le personnage vient de *Hamlet*. De quel poème s’agit-il ?",
@@ -603,7 +725,12 @@ window.RIMBAUD_DATA = {
             "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Millais_-_Ophelia.jpg?width=640",
             "source": "https://commons.wikimedia.org/wiki/File:Millais_-_Ophelia.jpg",
             "alt": "Ophélie — John Everett Millais, 1851-1852 (domaine public)"
-          }
+          },
+          "poemNumber": 5,
+          "themeIds": [
+            "mythologie",
+            "mort"
+          ]
         },
         {
           "q": "Des squelettes de pendus se livrent à une danse macabre. De quel poème s’agit-il ?",
@@ -621,7 +748,11 @@ window.RIMBAUD_DATA = {
           ],
           "id": "rimbaud-reconnaitre-06",
           "type": "quiz",
-          "more": "Une danse macabre représente les morts entraînant les vivants dans une danse : ce motif artistique rappelle depuis le Moyen Âge que tous les êtres humains sont mortels. Le grotesque mêle ici l’effrayant et le comique."
+          "more": "Une danse macabre représente les morts entraînant les vivants dans une danse : ce motif artistique rappelle depuis le Moyen Âge que tous les êtres humains sont mortels. Le grotesque mêle ici l’effrayant et le comique.",
+          "poemNumber": 6,
+          "themeIds": [
+            "mort"
+          ]
         },
         {
           "q": "Un faux dévot inspiré du personnage de Molière est humilié et dénudé. De quel poème s’agit-il ?",
@@ -644,7 +775,11 @@ window.RIMBAUD_DATA = {
             "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Pierre_Mignard_-_Portrait_de_Jean-Baptiste_Poquelin_dit_Moli%C3%A8re_(1622-1673)_-_Google_Art_Project_(cropped).png?width=640",
             "source": "https://commons.wikimedia.org/wiki/File:Pierre_Mignard_-_Portrait_de_Jean-Baptiste_Poquelin_dit_Moli%C3%A8re_(1622-1673)_-_Google_Art_Project_(cropped).png",
             "alt": "Molière — Pierre Mignard (domaine public)"
-          }
+          },
+          "poemNumber": 7,
+          "themeIds": [
+            "societe"
+          ]
         },
         {
           "q": "Une femme au corps repoussant sort d’une baignoire, à rebours de l’idéal mythologique. De quel poème s’agit-il ?",
@@ -667,7 +802,12 @@ window.RIMBAUD_DATA = {
             "url": "https://commons.wikimedia.org/wiki/Special:FilePath/The_Birth_of_Venus_by_Botticelli.jpg?width=640",
             "source": "https://commons.wikimedia.org/wiki/File:The_Birth_of_Venus_by_Botticelli.jpg",
             "alt": "La Naissance de Vénus — Sandro Botticelli, vers 1485 (domaine public)"
-          }
+          },
+          "poemNumber": 8,
+          "themeIds": [
+            "mythologie",
+            "creation"
+          ]
         },
         {
           "q": "Une longue promenade amoureuse imaginée s’achève sur une réponse prosaïque de Nina. De quel poème s’agit-il ?",
@@ -685,7 +825,11 @@ window.RIMBAUD_DATA = {
           ],
           "id": "rimbaud-reconnaitre-09",
           "type": "quiz",
-          "more": "Une repartie est une réponse vive à une parole. Une réponse prosaïque ramène à la réalité ordinaire, par opposition à l’idéalisation poétique."
+          "more": "Une repartie est une réponse vive à une parole. Une réponse prosaïque ramène à la réalité ordinaire, par opposition à l’idéalisation poétique.",
+          "poemNumber": 9,
+          "themeIds": [
+            "amour"
+          ]
         },
         {
           "q": "Un concert public donne lieu à une caricature des bourgeois de Charleville. De quel poème s’agit-il ?",
@@ -703,7 +847,11 @@ window.RIMBAUD_DATA = {
           ],
           "id": "rimbaud-reconnaitre-10",
           "type": "quiz",
-          "more": "La bourgeoisie désigne ici les milieux relativement aisés et attachés à leur position sociale. La caricature accentue certains traits pour rendre un personnage ridicule."
+          "more": "La bourgeoisie désigne ici les milieux relativement aisés et attachés à leur position sociale. La caricature accentue certains traits pour rendre un personnage ridicule.",
+          "poemNumber": 10,
+          "themeIds": [
+            "societe"
+          ]
         },
         {
           "q": "Cinq enfants affamés regardent un boulanger travailler à travers un soupirail. De quel poème s’agit-il ?",
@@ -721,7 +869,11 @@ window.RIMBAUD_DATA = {
           ],
           "id": "rimbaud-reconnaitre-11",
           "type": "quiz",
-          "more": "Un soupirail est une petite ouverture permettant d’éclairer ou d’aérer un sous-sol. Le contraste entre le pain chaud et les enfants affamés rend sensible la misère."
+          "more": "Un soupirail est une petite ouverture permettant d’éclairer ou d’aérer un sous-sol. Le contraste entre le pain chaud et les enfants affamés rend sensible la misère.",
+          "poemNumber": 11,
+          "themeIds": [
+            "societe"
+          ]
         },
         {
           "q": "Un adolescent connaît les enthousiasmes et les déconvenues d’une aventure amoureuse. De quel poème s’agit-il ?",
@@ -739,7 +891,11 @@ window.RIMBAUD_DATA = {
           ],
           "id": "rimbaud-reconnaitre-12",
           "type": "quiz",
-          "more": "Le titre joue avec le mot roman, qui désigne notamment un récit et peut évoquer une aventure sentimentale. L’ironie met à distance les grandes déclarations amoureuses."
+          "more": "Le titre joue avec le mot roman, qui désigne notamment un récit et peut évoquer une aventure sentimentale. L’ironie met à distance les grandes déclarations amoureuses.",
+          "poemNumber": 12,
+          "themeIds": [
+            "amour"
+          ]
         },
         {
           "q": "Un hommage aux combattants de la Révolution française conteste la récupération de leur souvenir par la presse impériale. De quel poème s’agit-il ?",
@@ -757,7 +913,11 @@ window.RIMBAUD_DATA = {
           ],
           "id": "rimbaud-reconnaitre-13",
           "type": "quiz",
-          "more": "Les années 1792 et 1793 renvoient à la Révolution française et à la défense de la jeune République. Rimbaud oppose cet héritage révolutionnaire à son utilisation par les partisans de l’Empire."
+          "more": "Les années 1792 et 1793 renvoient à la Révolution française et à la défense de la jeune République. Rimbaud oppose cet héritage révolutionnaire à son utilisation par les partisans de l’Empire.",
+          "poemNumber": 13,
+          "themeIds": [
+            "guerre"
+          ]
         },
         {
           "q": "La violence de la guerre contraste avec la nature et l’indifférence d’un Dieu associé aux richesses. De quel poème s’agit-il ?",
@@ -775,7 +935,13 @@ window.RIMBAUD_DATA = {
           ],
           "id": "rimbaud-reconnaitre-14",
           "type": "quiz",
-          "more": "La guerre franco-prussienne éclate en juillet 1870. Le poème oppose la souffrance des combattants à la richesse du culte, ce qui nourrit une critique religieuse."
+          "more": "La guerre franco-prussienne éclate en juillet 1870. Le poème oppose la souffrance des combattants à la richesse du culte, ce qui nourrit une critique religieuse.",
+          "poemNumber": 14,
+          "themeIds": [
+            "guerre",
+            "societe",
+            "mort"
+          ]
         },
         {
           "q": "Un portrait satirique de Napoléon III après sa défaite. De quel poème s’agit-il ?",
@@ -798,7 +964,11 @@ window.RIMBAUD_DATA = {
             "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Napoleon_III_by_Franz_Xaver_Winterhalter.png?width=640",
             "source": "https://commons.wikimedia.org/wiki/File:Napoleon_III_by_Franz_Xaver_Winterhalter.png",
             "alt": "Napoléon III — Franz Xaver Winterhalter, 1855 (domaine public)"
-          }
+          },
+          "poemNumber": 15,
+          "themeIds": [
+            "guerre"
+          ]
         },
         {
           "q": "Un voyage amoureux en train est imaginé dans un petit wagon rose. De quel poème s’agit-il ?",
@@ -816,7 +986,12 @@ window.RIMBAUD_DATA = {
           ],
           "id": "rimbaud-reconnaitre-16",
           "type": "quiz",
-          "more": "Le chemin de fer se développe fortement au XIXe siècle. Le wagon, objet moderne et quotidien, devient ici le cadre d’une rêverie amoureuse."
+          "more": "Le chemin de fer se développe fortement au XIXe siècle. Le wagon, objet moderne et quotidien, devient ici le cadre d’une rêverie amoureuse.",
+          "poemNumber": 16,
+          "themeIds": [
+            "amour",
+            "creation"
+          ]
         },
         {
           "q": "Un soldat semble dormir dans un vallon ; la fin du texte révèle sa mort. De quel poème s’agit-il ?",
@@ -834,7 +1009,12 @@ window.RIMBAUD_DATA = {
           ],
           "id": "rimbaud-reconnaitre-17",
           "type": "quiz",
-          "more": "Un val est une petite vallée. La guerre de 1870 constitue le contexte historique du poème, même si le texte ne précise ni la nationalité du soldat ni le lieu du combat."
+          "more": "Un val est une petite vallée. La guerre de 1870 constitue le contexte historique du poème, même si le texte ne précise ni la nationalité du soldat ni le lieu du combat.",
+          "poemNumber": 17,
+          "themeIds": [
+            "guerre",
+            "mort"
+          ]
         },
         {
           "q": "Un marcheur fait halte dans une auberge de Charleroi et savoure un repas. De quel poème s’agit-il ?",
@@ -852,7 +1032,11 @@ window.RIMBAUD_DATA = {
           ],
           "id": "rimbaud-reconnaitre-18",
           "type": "quiz",
-          "more": "Un cabaret désigne ici une auberge où l’on peut boire et manger. Charleroi se situe en Belgique : cette halte s’inscrit dans l’univers des fugues et des voyages de Rimbaud."
+          "more": "Un cabaret désigne ici une auberge où l’on peut boire et manger. Charleroi se situe en Belgique : cette halte s’inscrit dans l’univers des fugues et des voyages de Rimbaud.",
+          "poemNumber": 18,
+          "themeIds": [
+            "quotidien"
+          ]
         },
         {
           "q": "Une serveuse cherche un prétexte pour se faire embrasser. De quel poème s’agit-il ?",
@@ -870,7 +1054,12 @@ window.RIMBAUD_DATA = {
           ],
           "id": "rimbaud-reconnaitre-19",
           "type": "quiz",
-          "more": "Le titre désigne une jeune femme rusée ou espiègle. Le poème transforme une scène ordinaire d’auberge en jeu de séduction."
+          "more": "Le titre désigne une jeune femme rusée ou espiègle. Le poème transforme une scène ordinaire d’auberge en jeu de séduction.",
+          "poemNumber": 19,
+          "themeIds": [
+            "amour",
+            "quotidien"
+          ]
         },
         {
           "q": "Une gravure de propagande militaire est décrite sur un ton ironique. De quel poème s’agit-il ?",
@@ -888,7 +1077,11 @@ window.RIMBAUD_DATA = {
           ],
           "id": "rimbaud-reconnaitre-20",
           "type": "quiz",
-          "more": "La propagande cherche à influencer l’opinion. Rimbaud tourne en dérision une image célébrant le succès militaire français de Sarrebrück en août 1870."
+          "more": "La propagande cherche à influencer l’opinion. Rimbaud tourne en dérision une image célébrant le succès militaire français de Sarrebrück en août 1870.",
+          "poemNumber": 20,
+          "themeIds": [
+            "guerre"
+          ]
         },
         {
           "q": "Un vieux meuble et son contenu évoquent les souvenirs du passé. De quel poème s’agit-il ?",
@@ -906,7 +1099,11 @@ window.RIMBAUD_DATA = {
           ],
           "id": "rimbaud-reconnaitre-21",
           "type": "quiz",
-          "more": "Un buffet est un meuble de rangement, notamment pour la vaisselle et le linge. Les objets anciens deviennent les témoins d’un passé familial imaginé."
+          "more": "Un buffet est un meuble de rangement, notamment pour la vaisselle et le linge. Les objets anciens deviennent les témoins d’un passé familial imaginé.",
+          "poemNumber": 21,
+          "themeIds": [
+            "quotidien"
+          ]
         },
         {
           "q": "Un jeune poète vagabonde sous les étoiles et transforme sa pauvreté en richesse imaginaire. De quel poème s’agit-il ?",
@@ -924,7 +1121,12 @@ window.RIMBAUD_DATA = {
           ],
           "id": "rimbaud-reconnaitre-22",
           "type": "quiz",
-          "more": "La bohème désigne un mode de vie libre, souvent associé aux artistes vivant avec peu de moyens. Le poète transforme le manque matériel en richesse de l’imagination."
+          "more": "La bohème désigne un mode de vie libre, souvent associé aux artistes vivant avec peu de moyens. Le poète transforme le manque matériel en richesse de l’imagination.",
+          "poemNumber": 22,
+          "themeIds": [
+            "nature",
+            "creation"
+          ]
         },
         {
           "s": "Le second cahier comporte sept sonnets.",
@@ -936,7 +1138,8 @@ window.RIMBAUD_DATA = {
           ],
           "id": "rimbaud-v3",
           "type": "vf",
-          "more": "Les sept sonnets du second ensemble montrent que l’émancipation poétique n’implique pas l’abandon des formes traditionnelles."
+          "more": "Les sept sonnets du second ensemble montrent que l’émancipation poétique n’implique pas l’abandon des formes traditionnelles.",
+          "themeIds": []
         },
         {
           "source": "Reconnaître un poème",
@@ -951,7 +1154,11 @@ window.RIMBAUD_DATA = {
             "Les 22 poèmes"
           ],
           "id": "rimbaud-c1",
-          "type": "cit"
+          "type": "cit",
+          "poemNumber": 12,
+          "themeIds": [
+            "amour"
+          ]
         },
         {
           "source": "Reconnaître un poème",
@@ -967,7 +1174,12 @@ window.RIMBAUD_DATA = {
             "Les 22 poèmes"
           ],
           "id": "rimbaud-c2",
-          "type": "cit"
+          "type": "cit",
+          "poemNumber": 5,
+          "themeIds": [
+            "mythologie",
+            "mort"
+          ]
         },
         {
           "source": "Reconnaître un poème",
@@ -982,7 +1194,12 @@ window.RIMBAUD_DATA = {
             "Les 22 poèmes"
           ],
           "id": "rimbaud-c3",
-          "type": "cit"
+          "type": "cit",
+          "poemNumber": 22,
+          "themeIds": [
+            "nature",
+            "creation"
+          ]
         },
         {
           "source": "Reconnaître un poème",
@@ -997,7 +1214,103 @@ window.RIMBAUD_DATA = {
             "Les 22 poèmes"
           ],
           "id": "rimbaud-c4",
-          "type": "cit"
+          "type": "cit",
+          "poemNumber": 2,
+          "themeIds": [
+            "nature",
+            "quotidien"
+          ]
+        }
+      ],
+      "themes": [
+        {
+          "id": "nature",
+          "title": "Nature et liberté",
+          "description": "La marche, les fugues, le vagabondage et la nature.",
+          "poems": [
+            2,
+            4,
+            22
+          ]
+        },
+        {
+          "id": "amour",
+          "title": "Amour et sensualité",
+          "description": "La jeunesse, la séduction et le désir.",
+          "poems": [
+            1,
+            9,
+            12,
+            16,
+            19
+          ]
+        },
+        {
+          "id": "guerre",
+          "title": "Guerre et pouvoir politique",
+          "description": "La révolte, la violence et la propagande.",
+          "poems": [
+            3,
+            13,
+            14,
+            15,
+            17,
+            20
+          ]
+        },
+        {
+          "id": "societe",
+          "title": "Critique sociale et religieuse",
+          "description": "La bourgeoisie, la misère et l’hypocrisie.",
+          "poems": [
+            3,
+            7,
+            10,
+            11,
+            14
+          ]
+        },
+        {
+          "id": "mythologie",
+          "title": "Mythologie, beauté et laideur",
+          "description": "Les modèles artistiques et leur détournement.",
+          "poems": [
+            4,
+            5,
+            8
+          ]
+        },
+        {
+          "id": "quotidien",
+          "title": "Le quotidien et les sensations",
+          "description": "Les objets, les lieux et les plaisirs simples.",
+          "poems": [
+            2,
+            18,
+            19,
+            21
+          ]
+        },
+        {
+          "id": "mort",
+          "title": "Mort et souffrance",
+          "description": "Le tragique, le pathétique et le macabre.",
+          "poems": [
+            5,
+            6,
+            14,
+            17
+          ]
+        },
+        {
+          "id": "creation",
+          "title": "Création poétique",
+          "description": "L’imagination et la liberté d’écriture.",
+          "poems": [
+            8,
+            16,
+            22
+          ]
         }
       ]
     },
