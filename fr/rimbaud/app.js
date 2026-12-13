@@ -29,7 +29,8 @@ function CurrentExercise({item,onAnswer}){
  }
  if(item.type==="quiz")return h("div",{className:"v2-question"},
    h("div",{className:"v2-question-label"},"QUIZ"),
-   h("p",{className:"v2-question-text"},rich(item.q)),
+   h("p",{className:"v2-question-text",style:{whiteSpace:"pre-line"}},rich(item.q)),
+   item.hint?h("p",{className:"v2-prompt"},h("strong",{},"Indice : "),rich(item.hint)):null,
    h("div",{className:"v2-options"},...options.map((o,i)=>h("button",{key:i,disabled:choice!==null,onClick:()=>{setSelected(i);answer(o.correct)},className:optionClass(o.correct,selected===i)},h("span",{},rich(o.label)),mark(o.correct,selected===i)))),
    choice!==null?h(Feedback,{correctLabel:item.choices[item.correct]}):null
  );
