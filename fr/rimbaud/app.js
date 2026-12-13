@@ -52,7 +52,7 @@ function Daily({items,record,exit,title}){
    h("p",{},correct+" activités réussies sur "+items.length+". Les erreurs reviendront en priorité dans les prochaines sessions."),
    h("button",{className:"v2-primary",onClick:exit},"Revenir à la rubrique"));
  return h("div",{},
-   h("div",{className:"v2-session-top"},h("button",{onClick:exit},"← Quitter la révision"),h("span",{},(index+1)+" / "+items.length+" activités")),
+   h("div",{className:"v2-session-top"},h("button",{onClick:exit},"← Retour"),h("span",{},(index+1)+" / "+items.length+" activités")),
    h("h2",{className:"rimbaud-current-topic"},title),
    h("div",{className:"v2-progressbar"},h("div",{style:{width:((index+(result!==null?1:0))/items.length*100)+"%"}})),
    h(CurrentExercise,{key:current.id,item:current,onAnswer:ok=>{if(result!==null)return;record(current.id,ok);if(ok)setCorrect(n=>n+1);if(current.type==="flash"||current.type==="cit"){next()}else setResult(ok)}}),
