@@ -15,7 +15,12 @@ window.RIMBAUD_DATA = {
           ],
           "id": "rimbaud-naissance",
           "type": "flash",
-          "more": "Charleville est aujourd’hui intégrée à Charleville-Mézières, dans les Ardennes, près de la frontière belge."
+          "more": "Charleville est aujourd’hui intégrée à Charleville-Mézières, dans les Ardennes, près de la frontière belge.",
+          "image": {
+            "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Rimbaud-Carjat-02.jpg?width=640",
+            "source": "https://commons.wikimedia.org/wiki/File:Rimbaud-Carjat-02.jpg",
+            "alt": "Arthur Rimbaud — Étienne Carjat, octobre 1871 · Domaine public"
+          }
         },
         {
           "q": "Quand et où meurt Rimbaud ?",
@@ -59,7 +64,12 @@ window.RIMBAUD_DATA = {
           ],
           "id": "rimbaud-fugues",
           "type": "flash",
-          "more": "Une fugue est un départ sans autorisation du domicile familial. Les voyages de 1870 nourrissent notamment les poèmes de la route et de l’auberge."
+          "more": "Une fugue est un départ sans autorisation du domicile familial. Les voyages de 1870 nourrissent notamment les poèmes de la route et de l’auberge.",
+          "image": {
+            "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Rimbaud-Carjat-02.jpg?width=640",
+            "source": "https://commons.wikimedia.org/wiki/File:Rimbaud-Carjat-02.jpg",
+            "alt": "Arthur Rimbaud — Étienne Carjat, octobre 1871 · Domaine public"
+          }
         },
         {
           "q": "Quel rôle joue Paul Demeny ?",
@@ -92,7 +102,12 @@ window.RIMBAUD_DATA = {
           ],
           "id": "rimbaud-verlaine",
           "type": "flash",
-          "more": "Paul Verlaine (1844-1896) est un poète français, auteur notamment des *Poèmes saturniens* et des *Fêtes galantes*."
+          "more": "Paul Verlaine (1844-1896) est un poète français, auteur notamment des *Poèmes saturniens* et des *Fêtes galantes*.",
+          "image": {
+            "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Verlaine-photo.jpg?width=640",
+            "source": "https://commons.wikimedia.org/wiki/File:Verlaine-photo.jpg",
+            "alt": "Paul Verlaine — Otto Wegener, 1893 · Domaine public"
+          }
         },
         {
           "q": "Quelle œuvre Rimbaud publie-t-il en 1873 ?",
@@ -148,7 +163,12 @@ window.RIMBAUD_DATA = {
           ],
           "id": "rimbaud-v1",
           "type": "vf",
-          "more": "Le jeune âge de Rimbaud permet de comprendre l’importance de la jeunesse et de l’émancipation dans le parcours."
+          "more": "Le jeune âge de Rimbaud permet de comprendre l’importance de la jeunesse et de l’émancipation dans le parcours.",
+          "image": {
+            "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Rimbaud-Carjat-02.jpg?width=640",
+            "source": "https://commons.wikimedia.org/wiki/File:Rimbaud-Carjat-02.jpg",
+            "alt": "Arthur Rimbaud — Étienne Carjat, octobre 1871 · Domaine public"
+          }
         },
         {
           "s": "Izambard et Demeny ont exactement le même rôle.",
@@ -178,7 +198,12 @@ window.RIMBAUD_DATA = {
           ],
           "id": "rimbaud-composition",
           "type": "flash",
-          "more": "L’année 1870 est marquée par les fugues du jeune poète et par la guerre franco-prussienne."
+          "more": "L’année 1870 est marquée par les fugues du jeune poète et par la guerre franco-prussienne.",
+          "image": {
+            "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Rimbaud-Carjat-02.jpg?width=640",
+            "source": "https://commons.wikimedia.org/wiki/File:Rimbaud-Carjat-02.jpg",
+            "alt": "Arthur Rimbaud — Étienne Carjat, octobre 1871 · Domaine public"
+          }
         },
         {
           "q": "Comment sont répartis les 22 poèmes ?",
@@ -244,7 +269,12 @@ window.RIMBAUD_DATA = {
           ],
           "id": "rimbaud-poeme-03",
           "type": "flash",
-          "more": "Louis XVI règne de 1774 à 1792. La Révolution française commence en 1789. Le forgeron, artisan qui travaille le métal, incarne ici la parole du peuple face au pouvoir royal."
+          "more": "Louis XVI règne de 1774 à 1792. La Révolution française commence en 1789. Le forgeron, artisan qui travaille le métal, incarne ici la parole du peuple face au pouvoir royal.",
+          "image": {
+            "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Portrait-of-Louis-XVI.jpg?width=640",
+            "source": "https://commons.wikimedia.org/wiki/File:Portrait-of-Louis-XVI.jpg",
+            "alt": "Louis XVI — Joseph-Siffred Duplessis, 1777 · Domaine public"
+          }
         },
         {
           "q": "Que raconte ou évoque le poème « Soleil et chair » ?",
@@ -527,7 +557,12 @@ window.RIMBAUD_DATA = {
           ],
           "id": "rimbaud-reconnaitre-03",
           "type": "quiz",
-          "more": "Louis XVI règne de 1774 à 1792. La Révolution française commence en 1789. Le forgeron, artisan qui travaille le métal, incarne ici la parole du peuple face au pouvoir royal."
+          "more": "Louis XVI règne de 1774 à 1792. La Révolution française commence en 1789. Le forgeron, artisan qui travaille le métal, incarne ici la parole du peuple face au pouvoir royal.",
+          "image": {
+            "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Portrait-of-Louis-XVI.jpg?width=640",
+            "source": "https://commons.wikimedia.org/wiki/File:Portrait-of-Louis-XVI.jpg",
+            "alt": "Louis XVI — Joseph-Siffred Duplessis, 1777 · Domaine public"
+          }
         },
         {
           "q": "Une célébration de la nature féconde, de l’amour et des divinités antiques. De quel poème s’agit-il ?",
@@ -1018,7 +1053,12 @@ window.RIMBAUD_DATA = {
           ],
           "id": "rimbaud-commune",
           "type": "flash",
-          "more": "Du 18 mars au 28 mai 1871, après la défaite française face à la Prusse, des Parisiens se soulèvent contre le gouvernement d’Adolphe Thiers et instaurent un gouvernement révolutionnaire. Les communards défendent notamment la justice sociale et l’émancipation des travailleurs. L’expérience s’achève par la répression de la Semaine sanglante. Rimbaud évoque les événements dans « Chant de guerre parisien », en mai 1871, après les *Cahiers de Douai*."
+          "more": "Du 18 mars au 28 mai 1871, après la défaite française face à la Prusse, des Parisiens se soulèvent contre le gouvernement d’Adolphe Thiers et instaurent un gouvernement révolutionnaire. Les communards défendent notamment la justice sociale et l’émancipation des travailleurs. L’expérience s’achève par la répression de la Semaine sanglante. Rimbaud évoque les événements dans « Chant de guerre parisien », en mai 1871, après les *Cahiers de Douai*.",
+          "image": {
+            "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Barricade%20Paris%201871%20by%20Pierre-Ambrose%20Richebourg.jpg?width=640",
+            "source": "https://commons.wikimedia.org/wiki/File:Barricade_Paris_1871_by_Pierre-Ambrose_Richebourg.jpg",
+            "alt": "Barricade à l’angle de la place de l’Hôtel-de-Ville et de la rue de Rivoli, avril 1871 — Pierre-Ambrose Richebourg · CC0"
+          }
         },
         {
           "q": "Que privilégient les poètes parnassiens ?",
@@ -1040,7 +1080,12 @@ window.RIMBAUD_DATA = {
           ],
           "id": "rimbaud-romantisme",
           "type": "flash",
-          "more": "Le romantisme est un mouvement littéraire et artistique du XIXe siècle qui accorde notamment une place importante aux sentiments, à la nature et à la liberté."
+          "more": "Le romantisme est un mouvement littéraire et artistique du XIXe siècle qui accorde notamment une place importante aux sentiments, à la nature et à la liberté.",
+          "image": {
+            "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Victor%20Hugo%20001.jpg?width=640",
+            "source": "https://commons.wikimedia.org/wiki/File:Victor_Hugo_001.jpg",
+            "alt": "Victor Hugo — Nadar, vers 1884 · Domaine public"
+          }
         },
         {
           "q": "Pourquoi Baudelaire est-il important pour Rimbaud ?",
@@ -1108,7 +1153,12 @@ window.RIMBAUD_DATA = {
           ],
           "id": "rimbaud-v2",
           "type": "vf",
-          "more": "Du 18 mars au 28 mai 1871, après la défaite française face à la Prusse, des Parisiens se soulèvent contre le gouvernement d’Adolphe Thiers et instaurent un gouvernement révolutionnaire. Les communards défendent notamment la justice sociale et l’émancipation des travailleurs. L’expérience s’achève par la répression de la Semaine sanglante. Rimbaud évoque les événements dans « Chant de guerre parisien », en mai 1871, après les *Cahiers de Douai*."
+          "more": "Du 18 mars au 28 mai 1871, après la défaite française face à la Prusse, des Parisiens se soulèvent contre le gouvernement d’Adolphe Thiers et instaurent un gouvernement révolutionnaire. Les communards défendent notamment la justice sociale et l’émancipation des travailleurs. L’expérience s’achève par la répression de la Semaine sanglante. Rimbaud évoque les événements dans « Chant de guerre parisien », en mai 1871, après les *Cahiers de Douai*.",
+          "image": {
+            "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Barricade%20Paris%201871%20by%20Pierre-Ambrose%20Richebourg.jpg?width=640",
+            "source": "https://commons.wikimedia.org/wiki/File:Barricade_Paris_1871_by_Pierre-Ambrose_Richebourg.jpg",
+            "alt": "Barricade à l’angle de la place de l’Hôtel-de-Ville et de la rue de Rivoli, avril 1871 — Pierre-Ambrose Richebourg · CC0"
+          }
         },
         {
           "id": "rimbaud-ctx-coup",
@@ -1230,7 +1280,12 @@ window.RIMBAUD_DATA = {
           ],
           "correct": 0,
           "why": "Victor Hugo est une figure majeure du romantisme, notamment par le lyrisme et l’engagement politique et social.",
-          "more": "Victor Hugo (1802-1885), auteur des *Contemplations*, s’oppose au pouvoir de Napoléon III et vit de longues années en exil."
+          "more": "Victor Hugo (1802-1885), auteur des *Contemplations*, s’oppose au pouvoir de Napoléon III et vit de longues années en exil.",
+          "image": {
+            "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Victor%20Hugo%20001.jpg?width=640",
+            "source": "https://commons.wikimedia.org/wiki/File:Victor_Hugo_001.jpg",
+            "alt": "Victor Hugo — Nadar, vers 1884 · Domaine public"
+          }
         },
         {
           "id": "rimbaud-ctx-baudelaire",
