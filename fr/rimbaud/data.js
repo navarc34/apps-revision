@@ -31,7 +31,7 @@ window.RIMBAUD_DATA = {
           ],
           "id": "rimbaud-mort",
           "type": "flash",
-          "more": "Rimbaud revient d’Afrique en 1891, gravement malade. Il meurt à Marseille après une amputation de la jambe."
+          "more": "Rimbaud revient d’Afrique en 1891, atteint d’une tumeur cancéreuse au genou droit. Il subit une amputation de la jambe à Marseille, mais le cancer se généralise."
         },
         {
           "q": "Dans quelles disciplines Rimbaud se distingue-t-il au collège ?",
@@ -64,7 +64,7 @@ window.RIMBAUD_DATA = {
           ],
           "id": "rimbaud-fugues",
           "type": "flash",
-          "more": "Une fugue est un départ sans autorisation du domicile familial. Les voyages de 1870 nourrissent notamment les poèmes de la route et de l’auberge.",
+          "more": "Les voyages de 1870 nourrissent notamment les poèmes de la route et de l’auberge.",
           "image": {
             "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Rimbaud-Carjat-02.jpg?width=640",
             "source": "https://commons.wikimedia.org/wiki/File:Rimbaud-Carjat-02.jpg",
@@ -80,7 +80,7 @@ window.RIMBAUD_DATA = {
           ],
           "id": "rimbaud-demeny",
           "type": "flash",
-          "more": "Les manuscrits sont des textes écrits à la main. Ceux confiés à Demeny constituent les deux ensembles que les éditeurs appellent aujourd’hui *Cahiers de Douai*."
+          "more": "Les manuscrits sont des textes écrits à la main. Ceux confiés à Demeny constituent les deux ensembles que les éditeurs appellent aujourd’hui *Cahiers de Douai*. Leurs poèmes paraissent ensemble pour la première fois en novembre 1891, parmi d’autres poèmes, dans le recueil *Reliquaire*."
         },
         {
           "q": "Que demande Rimbaud à Demeny en juin 1871 ?",
@@ -94,7 +94,7 @@ window.RIMBAUD_DATA = {
           "more": "Cette demande montre que Rimbaud prend rapidement ses distances avec ses premiers poèmes. La conservation des manuscrits permet aujourd’hui de les lire."
         },
         {
-          "q": "Qui Rimbaud rencontre-t-il à Paris en 1871 ?",
+          "q": "Quel autre poète Rimbaud rencontre-t-il à Paris en 1871 ?",
           "a": "Paul Verlaine, avec lequel il noue une relation amoureuse et littéraire.",
           "tag": "Biographie",
           "tags": [
@@ -110,26 +110,15 @@ window.RIMBAUD_DATA = {
           }
         },
         {
-          "q": "Quelle œuvre Rimbaud publie-t-il en 1873 ?",
-          "a": "*Une saison en enfer*.",
+          "q": "Connais-tu le nom d’un autre recueil poétique de Rimbaud ?",
+          "a": "*Illuminations* ou *Une saison en enfer*.",
           "tag": "Biographie",
           "tags": [
             "Biographie"
           ],
           "id": "rimbaud-saison",
           "type": "flash",
-          "more": "*Une saison en enfer* est un ensemble de textes en prose et en vers dans lequel Rimbaud interroge notamment son expérience et ses ambitions poétiques."
-        },
-        {
-          "q": "Quand les *Illuminations* sont-elles publiées ?",
-          "a": "En 1886.",
-          "tag": "Biographie",
-          "tags": [
-            "Biographie"
-          ],
-          "id": "rimbaud-illuminations",
-          "type": "flash",
-          "more": "L’œuvre rassemble principalement des poèmes en prose, mais aussi des textes en vers libres. Elle paraît alors que Rimbaud a quitté la vie littéraire."
+          "more": "*Une saison en enfer*, publiée en 1873 par Rimbaud, rassemble des textes principalement en prose qui interrogent son expérience et ses ambitions poétiques. Les *Illuminations*, publiées en 1886, réunissent principalement des poèmes en prose, mais aussi des textes en vers libres. Ces deux œuvres témoignent du renouvellement de l’écriture poétique."
         },
         {
           "q": "À quel âge environ cesse-t-il d’écrire de la poésie ?",
@@ -143,7 +132,7 @@ window.RIMBAUD_DATA = {
           "more": "La date exacte de ses derniers écrits poétiques reste discutée. Il mène ensuite une vie de voyages et d’activités commerciales."
         },
         {
-          "q": "Que fait-il à Aden et à Harar ?",
+          "q": "Que fait Rimbaud dans les villes d’Aden et de Harar ?",
           "a": "Il exerce des activités commerciales, au Yémen actuel et en Éthiopie actuelle.",
           "tag": "Biographie",
           "tags": [
@@ -171,9 +160,9 @@ window.RIMBAUD_DATA = {
           }
         },
         {
-          "s": "Izambard et Demeny ont exactement le même rôle.",
+          "s": "Georges Izambard et Paul Demeny furent tous deux professeurs de Rimbaud.",
           "v": false,
-          "why": "Izambard est professeur ; Demeny conserve les manuscrits.",
+          "why": "Faux. Georges Izambard fut son professeur de rhétorique ; Paul Demeny était un poète auquel Rimbaud confia ses manuscrits.",
           "tag": "Biographie",
           "tags": [
             "Biographie"
